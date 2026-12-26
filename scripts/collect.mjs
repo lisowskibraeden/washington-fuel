@@ -7,6 +7,7 @@ import {collectKwikTrip} from './kwiktrip.mjs';
 import {collectChains} from './chains.mjs';
 import {COUNTY,TOWNS,mergeStations,censusMatch} from './core.mjs';
 import {combineStations} from './merge.mjs';
+import {loadVerified,verifiedMatch} from './verified.mjs';
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 // Standalone GasBuddy attempts never replace the site's working fallback data.
 const gasbuddyOnly=process.argv.includes('--gasbuddy-only');
@@ -16,6 +17,7 @@ const attemptedAt=new Date().toISOString();
 const read=async(p,fallback)=>{try{return JSON.parse(await fs.readFile(p,'utf8'))}catch(e){if(e.code==='ENOENT')return fallback;throw e}};
 const previous=await read(DATA,{schemaVersion:1,stations:[],lastSuccessAt:null});
 const cache=await read(CACHE,{});
+const verified=loadVerified();
 const pause=ms=>new Promise(r=>setTimeout(r,ms));
 const limited=process.argv.includes('--smoke')?TOWNS.slice(0,1):TOWNS;
 const gasbuddy=await collectGasBuddy({towns:limited,standardChrome:process.argv.includes('--standard-chrome'),headless:!process.argv.includes('--headed'),channel:process.argv.includes('--chrome')?'chrome':undefined});
@@ -42,6 +44,8 @@ async function verifyCounty(station){
  if(station.countyAuthority==='Kwik Trip county field'&&station.countyFips===COUNTY.fips)return;
  const key=`${station.address}, ${station.city}, WI`.toUpperCase();
  let entry=cache[key];
+ const listed=entry?.countyFips?null:verifiedMatch(station,verified,COUNTY.fips);
+ if(listed)cache[key]=entry={...listed,checkedAt:new Date().toISOString(),checkedWithPostalCode:station.postalCode||null};
  if(!entry || Date.now()-Date.parse(entry.checkedAt)>(entry.countyFips?180:7)*86400e3 || (!entry.countyFips&&station.postalCode&&entry.checkedWithPostalCode!==station.postalCode)){
   try{
    const u=new URL('https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress');

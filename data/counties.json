@@ -1070,7 +1070,7 @@
    "city": "Milwaukee, WI",
    "product": "87RE10"
   },
-  "towns": ["west-bend", "washington-county", "germantown", "hartford", "richfield", "jackson", "kewaskum", "slinger", "colgate", "allenton", "hubertus", "newburg"]
+  "towns": ["west-bend", "germantown", "hartford", "richfield", "jackson", "kewaskum", "slinger", "colgate", "allenton", "hubertus", "newburg"]
  },
  "waukesha": {
   "name": "Waukesha",

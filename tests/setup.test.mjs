@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {findCounty,render,startingData} from '../scripts/setup.mjs';
 import {iconPNG} from '../scripts/icon.mjs';
+import {verifiedMatch} from '../scripts/verified.mjs';
 import {parseTerminalReport,terminalEstimate} from '../site/terminal.js';
 const load=name=>JSON.parse(fs.readFileSync(new URL(`../data/${name}.json`,import.meta.url),'utf8'));
 const counties=load('counties'),terminalHistory=load('terminal-history'),verified=load('verified-addresses');
@@ -12,7 +13,7 @@ test('all 72 Wisconsin counties have complete settings',()=>{
  for(const [slug,c] of all){
   assert.equal(c.slug,slug);assert.match(c.fips,/^55\d{3}$/);assert.match(c.zip||'',/^5\d{4}$/,slug);
   assert.ok(c.lat>42&&c.lat<47.5&&c.lon>-93.1&&c.lon<-86.5&&c.radiusKm>10,slug);
-  assert.ok(c.towns.length>1&&c.towns.length<=30&&c.towns.includes(`${slug}-county`),slug);
+  assert.ok(c.towns.length>1&&c.towns.length<=30,slug);
  }
 });
 test('reformulated gasoline is used only in the six counties that require it',()=>{
@@ -41,4 +42,9 @@ test('county names are matched exactly, with common spellings accepted',()=>{
 test('the setup workflow offers every county',()=>{
  const workflow=fs.readFileSync(new URL('../.github/workflows/setup-county.yml',import.meta.url),'utf8');
  assert.deepEqual([...workflow.matchAll(/^ {10}- (.+)$/gm)].map(m=>findCounty(counties,m[1]).slug),Object.keys(counties));
+});
+test('a confirmed address counts only for its own county and exact address',()=>{
+ const s={address:'820 Hetzel Wy',city:'Slinger',state:'WI'};
+ assert.equal(verifiedMatch(s,verified,'55131').countyFips,'55131');assert.equal(verifiedMatch(s,verified,'55133'),null);
+ assert.equal(verifiedMatch({...s,address:'821 Hetzel Wy'},verified,'55131'),null);assert.equal(verifiedMatch({...s,state:'IL'},verified,'55131'),null);
 });

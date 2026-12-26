@@ -15,7 +15,6 @@ export const COUNTY = {
   },
   "towns": [
     "west-bend",
-    "washington-county",
     "germantown",
     "hartford",
     "richfield",

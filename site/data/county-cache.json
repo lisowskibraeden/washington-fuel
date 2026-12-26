@@ -1543,5 +1543,15 @@
     },
     "checkedAt": "2026-12-26T21:49:20.457Z",
     "checkedWithPostalCode": "53002"
+  },
+  "11728 W HAMPTON AVE, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "11728 W HAMPTON AVE, MILWAUKEE, WI, 53225",
+    "coordinates": {
+      "x": -88.059127800466,
+      "y": 43.104824515596
+    },
+    "checkedAt": "2026-12-26T23:06:02.833Z",
+    "checkedWithPostalCode": "53225"
   }
 }

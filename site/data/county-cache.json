@@ -590,8 +590,9 @@
     "checkedWithPostalCode": "53089"
   },
   "820 HETZEL WY, SLINGER, WI": {
-    "countyFips": null,
-    "checkedAt": "2026-12-26T21:48:59.696Z",
+    "countyFips": "55131",
+    "countyAuthority": "Verified station address list",
+    "checkedAt": "2026-12-26T23:19:16.006Z",
     "checkedWithPostalCode": "53086"
   },
   "715 W CAPITOL DR, HARTLAND, WI": {
@@ -670,8 +671,9 @@
     "checkedWithPostalCode": "53186"
   },
   "3230 WI-145, RICHFIELD, WI": {
-    "countyFips": null,
-    "checkedAt": "2026-12-26T21:49:01.896Z",
+    "countyFips": "55131",
+    "countyAuthority": "Verified station address list",
+    "checkedAt": "2026-12-26T23:19:16.006Z",
     "checkedWithPostalCode": "53076"
   },
   "1610 LINCOLN AVE, WAUKESHA, WI": {
@@ -755,8 +757,9 @@
     "checkedWithPostalCode": "53226"
   },
   "11190 PILGRIM RD, GERMANTOWN, WI": {
-    "countyFips": null,
-    "checkedAt": "2026-12-26T21:49:03.611Z",
+    "countyFips": "55131",
+    "countyAuthority": "Verified station address list",
+    "checkedAt": "2026-12-26T23:19:16.006Z",
     "checkedWithPostalCode": "53022"
   },
   "805 CARDINAL LN, HARTLAND, WI": {
@@ -855,8 +858,9 @@
     "checkedWithPostalCode": "53012"
   },
   "N96WI17500 COUNTY LINE RD, GERMANTOWN, WI": {
-    "countyFips": null,
-    "checkedAt": "2026-12-26T21:49:05.655Z",
+    "countyFips": "55131",
+    "countyAuthority": "Verified station address list",
+    "checkedAt": "2026-12-26T23:19:16.006Z",
     "checkedWithPostalCode": "53022"
   },
   "1299 WASHINGTON AVE, CEDARBURG, WI": {
@@ -870,8 +874,9 @@
     "checkedWithPostalCode": null
   },
   "2712 E SUMNER ST, HARTFORD, WI": {
-    "countyFips": null,
-    "checkedAt": "2026-12-26T21:49:06.132Z",
+    "countyFips": "55131",
+    "countyAuthority": "Verified station address list",
+    "checkedAt": "2026-12-26T23:19:16.006Z",
     "checkedWithPostalCode": "53027"
   },
   "N56 W13920 SILVER SPRING DR, MENOMONEE FALLS, WI": {
@@ -915,8 +920,9 @@
     "checkedWithPostalCode": null
   },
   "1306 APPLETON AVE, RICHFIELD, WI": {
-    "countyFips": null,
-    "checkedAt": "2026-12-26T21:49:07.201Z",
+    "countyFips": "55131",
+    "countyAuthority": "Verified station address list",
+    "checkedAt": "2026-12-26T23:19:16.006Z",
     "checkedWithPostalCode": "53033"
   },
   "11800 W SILVER SPRING DR, MILWAUKEE, WI": {
@@ -930,8 +936,9 @@
     "checkedWithPostalCode": "53225"
   },
   "N128 W21760 HOLY HILL RD, GERMANTOWN, WI": {
-    "countyFips": null,
-    "checkedAt": "2026-12-26T21:49:07.769Z",
+    "countyFips": "55131",
+    "countyAuthority": "Verified station address list",
+    "checkedAt": "2026-12-26T23:19:16.006Z",
     "checkedWithPostalCode": "53022"
   },
   "W232 N6116 WAUKESHA AVE, SUSSEX, WI": {

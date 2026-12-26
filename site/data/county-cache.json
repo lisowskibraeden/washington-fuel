@@ -163,5 +163,1385 @@
     "countyFips": "55131",
     "countyAuthority": "Verified station address list",
     "checkedAt": "2026-12-26T00:00:00.000Z"
+  },
+  "230 W SUMMIT AVE, WALES, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "230 E SUMMIT AVE, WALES, WI, 53183",
+    "coordinates": {
+      "x": -88.379550940551,
+      "y": 43.013195477856
+    },
+    "checkedAt": "2026-12-26T21:48:49.034Z",
+    "checkedWithPostalCode": "53183"
+  },
+  "415 N WALES RD, WALES, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "415 N WALES RD, WALES, WI, 53183",
+    "coordinates": {
+      "x": -88.384049506114,
+      "y": 43.010976560687
+    },
+    "checkedAt": "2026-12-26T21:48:49.038Z",
+    "checkedWithPostalCode": "53183"
+  },
+  "15340 W BLUEMOUND RD, ELM GROVE, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "15340 W BLUEMOUND RD, ELM GROVE, WI, 53122",
+    "coordinates": {
+      "x": -88.105290263006,
+      "y": 43.036163604581
+    },
+    "checkedAt": "2026-12-26T21:48:49.039Z",
+    "checkedWithPostalCode": null
+  },
+  "4801 N 76TH ST, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "4801 N 76TH ST, MILWAUKEE, WI, 53218",
+    "coordinates": {
+      "x": -88.006549875164,
+      "y": 43.105066199893
+    },
+    "checkedAt": "2026-12-26T21:48:49.583Z",
+    "checkedWithPostalCode": "53218"
+  },
+  "4778 N 76TH ST, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "4778 N 76TH ST, MILWAUKEE, WI, 53218",
+    "coordinates": {
+      "x": -88.006540956338,
+      "y": 43.104554340674
+    },
+    "checkedAt": "2026-12-26T21:48:49.583Z",
+    "checkedWithPostalCode": "53218"
+  },
+  "3075 N 124TH ST, BROOKFIELD, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "3075 N 124TH ST, BROOKFIELD, WI, 53005",
+    "coordinates": {
+      "x": -88.066687710584,
+      "y": 43.073903801272
+    },
+    "checkedAt": "2026-12-26T21:48:49.611Z",
+    "checkedWithPostalCode": "53005"
+  },
+  "516 MAIN ST, KEWASKUM, WI": {
+    "countyFips": "55131",
+    "matchedAddress": "516 MAIN ST, KEWASKUM, WI, 53040",
+    "coordinates": {
+      "x": -88.220581902731,
+      "y": 43.520909386035
+    },
+    "checkedAt": "2026-12-26T21:48:50.122Z",
+    "checkedWithPostalCode": "53040"
+  },
+  "750 CHURCH ST, ALLENTON, WI": {
+    "countyFips": "55131",
+    "matchedAddress": "750 CHURCH ST, ALLENTON, WI, 53002",
+    "coordinates": {
+      "x": -88.339542055322,
+      "y": 43.423495046608
+    },
+    "checkedAt": "2026-12-26T21:48:50.125Z",
+    "checkedWithPostalCode": "53002"
+  },
+  "744 E WISCONSIN AVE, OCONOMOWOC, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "744 E WISCONSIN AVE, OCONOMOWOC, WI, 53066",
+    "coordinates": {
+      "x": -88.488846469397,
+      "y": 43.107554947386
+    },
+    "checkedAt": "2026-12-26T21:48:50.178Z",
+    "checkedWithPostalCode": "53066"
+  },
+  "N67W27666 SILVER SPRING DR, SUSSEX, WI": {
+    "countyFips": null,
+    "checkedAt": "2026-12-26T21:48:50.594Z",
+    "checkedWithPostalCode": "53089"
+  },
+  "6400 N 43RD ST, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "6400 N 43RD ST, MILWAUKEE, WI, 53209",
+    "coordinates": {
+      "x": -87.965897566514,
+      "y": 43.133987884351
+    },
+    "checkedAt": "2026-12-26T21:48:50.809Z",
+    "checkedWithPostalCode": "53209"
+  },
+  "924 FLEETFOOT DR, WAUKESHA, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "924 FLEETFOOT DR, WAUKESHA, WI, 53186",
+    "coordinates": {
+      "x": -88.200818362725,
+      "y": 42.994749113249
+    },
+    "checkedAt": "2026-12-26T21:48:50.847Z",
+    "checkedWithPostalCode": "53186"
+  },
+  "W124N8145 WI-145, MENOMONEE FALLS, WI": {
+    "countyFips": null,
+    "checkedAt": "2026-12-26T21:48:51.245Z",
+    "checkedWithPostalCode": null
+  },
+  "402 E WISCONSIN AVE, OCONOMOWOC, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "402 E WISCONSIN AVE, OCONOMOWOC, WI, 53066",
+    "coordinates": {
+      "x": -88.49456383928,
+      "y": 43.109582674513
+    },
+    "checkedAt": "2026-12-26T21:48:51.383Z",
+    "checkedWithPostalCode": "53066"
+  },
+  "443 PEWAUKEE RD, PEWAUKEE, WI": {
+    "countyFips": null,
+    "checkedAt": "2026-12-26T21:48:51.776Z",
+    "checkedWithPostalCode": "53072"
+  },
+  "34854 E WISCONSIN AVE, OKAUCHEE, WI": {
+    "countyFips": null,
+    "checkedAt": "2026-12-26T21:48:51.781Z",
+    "checkedWithPostalCode": "53069"
+  },
+  "3960 N BROOKFIELD RD, BROOKFIELD, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "3960 N BROOKFIELD RD, BROOKFIELD, WI, 53045",
+    "coordinates": {
+      "x": -88.145936703217,
+      "y": 43.089953124985
+    },
+    "checkedAt": "2026-12-26T21:48:52.366Z",
+    "checkedWithPostalCode": "53045"
+  },
+  "1301 OCONOMOWOC PKWY, OCONOMOWOC, WI": {
+    "countyFips": null,
+    "checkedAt": "2026-12-26T21:48:52.755Z",
+    "checkedWithPostalCode": "53066"
+  },
+  "1620 E MAIN ST, WAUKESHA, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "1620 E MAIN ST, WAUKESHA, WI, 53186",
+    "coordinates": {
+      "x": -88.204034157913,
+      "y": 43.020095506446
+    },
+    "checkedAt": "2026-12-26T21:48:52.902Z",
+    "checkedWithPostalCode": "53186"
+  },
+  "10605 W NORTH AVE, WAUWATOSA, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "10605 W NORTH AVE, WAUWATOSA, WI, 53226",
+    "coordinates": {
+      "x": -88.045060274935,
+      "y": 43.060148240645
+    },
+    "checkedAt": "2026-12-26T21:48:52.913Z",
+    "checkedWithPostalCode": "53226"
+  },
+  "N92W17387 APPLETON AVE, MENOMONEE FALLS, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "N92W17387 APPLETON AVE, MENOMONEE FALLS, WI, 53051",
+    "coordinates": {
+      "x": -88.126050808966,
+      "y": 43.185336127874
+    },
+    "checkedAt": "2026-12-26T21:48:53.493Z",
+    "checkedWithPostalCode": null
+  },
+  "2005 N CALHOUN RD, BROOKFIELD, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "2005 N CALHOUN RD, BROOKFIELD, WI, 53005",
+    "coordinates": {
+      "x": -88.12638443758,
+      "y": 43.057593249066
+    },
+    "checkedAt": "2026-12-26T21:48:53.558Z",
+    "checkedWithPostalCode": "53005"
+  },
+  "14100 W CAPITOL DR, BROOKFIELD, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "14100 W CAPITOL DR, BROOKFIELD, WI, 53005",
+    "coordinates": {
+      "x": -88.087927328188,
+      "y": 43.089824012873
+    },
+    "checkedAt": "2026-12-26T21:48:53.745Z",
+    "checkedWithPostalCode": "53005"
+  },
+  "11417 WATERTOWN PLANK RD, WAUWATOSA, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "11417 W WATERTOWN PLANK RD, WAUWATOSA, WI, 53226",
+    "coordinates": {
+      "x": -88.05562347185,
+      "y": 43.045457228368
+    },
+    "checkedAt": "2026-12-26T21:48:54.263Z",
+    "checkedWithPostalCode": "53226"
+  },
+  "304 N GRAND AVE, WAUKESHA, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "304 N GRAND AVE, WAUKESHA, WI, 53186",
+    "coordinates": {
+      "x": -88.231816959206,
+      "y": 43.00593854694
+    },
+    "checkedAt": "2026-12-26T21:48:54.273Z",
+    "checkedWithPostalCode": "53186"
+  },
+  "1436 E MORELAND BLVD, WAUKESHA, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "1436 E MORELAND BLVD, WAUKESHA, WI, 53186",
+    "coordinates": {
+      "x": -88.210269922491,
+      "y": 43.024044880336
+    },
+    "checkedAt": "2026-12-26T21:48:54.275Z",
+    "checkedWithPostalCode": "53186"
+  },
+  "130 DYNEX DR, PEWAUKEE, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "130 DYNEX DR, PEWAUKEE, WI, 53072",
+    "coordinates": {
+      "x": -88.253531459059,
+      "y": 43.082711632509
+    },
+    "checkedAt": "2026-12-26T21:48:54.834Z",
+    "checkedWithPostalCode": "53072"
+  },
+  "401 E NORTH ST, WAUKESHA, WI": {
+    "countyFips": null,
+    "checkedAt": "2026-12-26T21:48:54.936Z",
+    "checkedWithPostalCode": "53188"
+  },
+  "12324 W NORTH AVE, WAUWATOSA, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "12324 W NORTH AVE, WAUWATOSA, WI, 53226",
+    "coordinates": {
+      "x": -88.066316773803,
+      "y": 43.059997502959
+    },
+    "checkedAt": "2026-12-26T21:48:54.958Z",
+    "checkedWithPostalCode": "53226"
+  },
+  "1600 E SUNSET DR, WAUKESHA, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "1600 E SUNSET DR, WAUKESHA, WI, 53189",
+    "coordinates": {
+      "x": -88.206998924187,
+      "y": 42.98643419099
+    },
+    "checkedAt": "2026-12-26T21:48:55.489Z",
+    "checkedWithPostalCode": "53189"
+  },
+  "N51 W24847 LISBON RD, PEWAUKEE, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "N51W24847 LISBON RD, PEWAUKEE, WI, 53072",
+    "coordinates": {
+      "x": -88.239739124823,
+      "y": 43.112042497872
+    },
+    "checkedAt": "2026-12-26T21:48:55.507Z",
+    "checkedWithPostalCode": "53072"
+  },
+  "N88 W15476 MAIN ST, MENOMONEE FALLS, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "N88W15476 MAIN ST, MENOMONEE FALLS, WI, 53051",
+    "coordinates": {
+      "x": -88.103144373692,
+      "y": 43.179227198638
+    },
+    "checkedAt": "2026-12-26T21:48:55.519Z",
+    "checkedWithPostalCode": "53051"
+  },
+  "831 E SUNSET DR, WAUKESHA, WI": {
+    "countyFips": null,
+    "checkedAt": "2026-12-26T21:48:55.924Z",
+    "checkedWithPostalCode": "53189"
+  },
+  "2001 GOLF RD, PEWAUKEE, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "2001 GOLF RD, PEWAUKEE, WI, 53072",
+    "coordinates": {
+      "x": -88.255957377292,
+      "y": 43.049489941318
+    },
+    "checkedAt": "2026-12-26T21:48:56.066Z",
+    "checkedWithPostalCode": "53072"
+  },
+  "8050 N 124TH ST, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "8050 N 124TH ST, MILWAUKEE, WI, 53224",
+    "coordinates": {
+      "x": -88.063996773075,
+      "y": 43.165482126741
+    },
+    "checkedAt": "2026-12-26T21:48:56.167Z",
+    "checkedWithPostalCode": "53223"
+  },
+  "1700 PEWAUKEE RD, WAUKESHA, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "1700 PEWAUKEE RD, WAUKESHA, WI, 53188",
+    "coordinates": {
+      "x": -88.226099067169,
+      "y": 43.025995262252
+    },
+    "checkedAt": "2026-12-26T21:48:56.740Z",
+    "checkedWithPostalCode": "53188"
+  },
+  "12501 W ARDEN PL, BUTLER, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "12501 W ARDEN PL, BUTLER, WI, 53007",
+    "coordinates": {
+      "x": -88.066742606337,
+      "y": 43.099356541409
+    },
+    "checkedAt": "2026-12-26T21:48:56.769Z",
+    "checkedWithPostalCode": null
+  },
+  "N56W14150 SILVER SPRING DR, MENOMONEE FALLS, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "N56W14150 SILVER SPRING DR, MENOMONEE FALLS, WI, 53051",
+    "coordinates": {
+      "x": -88.087139712224,
+      "y": 43.119297866569
+    },
+    "checkedAt": "2026-12-26T21:48:57.328Z",
+    "checkedWithPostalCode": "53051"
+  },
+  "1555 PABST FARMS BLVD, OCONOMOWOC, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "1555 PABST FARMS BLVD, OCONOMOWOC, WI, 53066",
+    "coordinates": {
+      "x": -88.453402489262,
+      "y": 43.06772838756
+    },
+    "checkedAt": "2026-12-26T21:48:57.382Z",
+    "checkedWithPostalCode": "53066"
+  },
+  "2101 S MOORLAND RD, NEW BERLIN, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "2101 S MOORLAND RD, NEW BERLIN, WI, 53151",
+    "coordinates": {
+      "x": -88.108127448262,
+      "y": 43.007434911139
+    },
+    "checkedAt": "2026-12-26T21:48:57.465Z",
+    "checkedWithPostalCode": "53151"
+  },
+  "N56W22100 SILVER SPRING DR, LISBON, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "N56W22100 SILVER SPRING DR, LISBON, WI, 53089",
+    "coordinates": {
+      "x": -88.185126602533,
+      "y": 43.120293290055
+    },
+    "checkedAt": "2026-12-26T21:48:57.985Z",
+    "checkedWithPostalCode": "53089"
+  },
+  "W250 N5279 BUSINESS DR, SUSSEX, WI": {
+    "countyFips": null,
+    "checkedAt": "2026-12-26T21:48:58.374Z",
+    "checkedWithPostalCode": "53089"
+  },
+  "9051 N GREEN BAY RD, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "9051 N GREEN BAY RD, MILWAUKEE, WI, 53209",
+    "coordinates": {
+      "x": -87.963389232368,
+      "y": 43.18235263663
+    },
+    "checkedAt": "2026-12-26T21:48:58.505Z",
+    "checkedWithPostalCode": "53209"
+  },
+  "W260N9579 WI-164, COLGATE, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "W260N9579 STATE HWY 164, COLGATE, WI, 53017",
+    "coordinates": {
+      "x": -88.261479353619,
+      "y": 43.192627256839
+    },
+    "checkedAt": "2026-12-26T21:48:59.088Z",
+    "checkedWithPostalCode": "53017"
+  },
+  "10745 W CAPITOL DR, WAUWATOSA, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "10745 W CAPITOL DR, WAUWATOSA, WI, 53222",
+    "coordinates": {
+      "x": -88.046700197835,
+      "y": 43.08953862495
+    },
+    "checkedAt": "2026-12-26T21:48:59.089Z",
+    "checkedWithPostalCode": "53222"
+  },
+  "W260N9579 STATE HWY 164, SUSSEX, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "W260N9579 STATE HWY 164, COLGATE, WI, 53017",
+    "coordinates": {
+      "x": -88.261479353619,
+      "y": 43.192627256839
+    },
+    "checkedAt": "2026-12-26T21:48:59.303Z",
+    "checkedWithPostalCode": "53017"
+  },
+  "W221 N6314 LIEDS LN, LISBON, WI": {
+    "countyFips": null,
+    "checkedAt": "2026-12-26T21:48:59.693Z",
+    "checkedWithPostalCode": "53089"
+  },
+  "820 HETZEL WY, SLINGER, WI": {
+    "countyFips": null,
+    "checkedAt": "2026-12-26T21:48:59.696Z",
+    "checkedWithPostalCode": "53086"
+  },
+  "715 W CAPITOL DR, HARTLAND, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "715 W CAPITOL DR, HARTLAND, WI, 53029",
+    "coordinates": {
+      "x": -88.358254468325,
+      "y": 43.10060030641
+    },
+    "checkedAt": "2026-12-26T21:48:59.837Z",
+    "checkedWithPostalCode": "53029"
+  },
+  "1906 KIRKLAND WAY, OCONOMOWOC, WI": {
+    "countyFips": null,
+    "checkedAt": "2026-12-26T21:49:00.228Z",
+    "checkedWithPostalCode": "53066"
+  },
+  "14000 W GREENFIELD AVE, BROOKFIELD, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "14000 W GREENFIELD AVE, BROOKFIELD, WI, 53005",
+    "coordinates": {
+      "x": -88.089219126329,
+      "y": 43.01673446274
+    },
+    "checkedAt": "2026-12-26T21:49:00.374Z",
+    "checkedWithPostalCode": "53005"
+  },
+  "W265N2693 MEADOWBROOK RD, PEWAUKEE, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "W265N2693 MEADOWBROOK RD, PEWAUKEE, WI, 53072",
+    "coordinates": {
+      "x": -88.275456048426,
+      "y": 43.069665666886
+    },
+    "checkedAt": "2026-12-26T21:49:00.897Z",
+    "checkedWithPostalCode": "53072"
+  },
+  "19075 W BLUEMOUND RD, BROOKFIELD, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "19075 W BLUEMOUND RD, BROOKFIELD, WI, 53045",
+    "coordinates": {
+      "x": -88.149951640859,
+      "y": 43.035919978326
+    },
+    "checkedAt": "2026-12-26T21:49:00.937Z",
+    "checkedWithPostalCode": null
+  },
+  "114 E BROADWAY ST, WAUKESHA, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "114 E BROADWAY ST, WAUKESHA, WI, 53186",
+    "coordinates": {
+      "x": -88.226411258328,
+      "y": 43.009630829532
+    },
+    "checkedAt": "2026-12-26T21:49:00.962Z",
+    "checkedWithPostalCode": "53186"
+  },
+  "506 WAUWATOSA RD, CEDARBURG, WI": {
+    "countyFips": "55089",
+    "matchedAddress": "506 WAUWATOSA RD, CEDARBURG, WI, 53012",
+    "coordinates": {
+      "x": -88.004195260656,
+      "y": 43.293690663081
+    },
+    "checkedAt": "2026-12-26T21:49:01.491Z",
+    "checkedWithPostalCode": "53012"
+  },
+  "521 S GRAND AVE, WAUKESHA, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "521 S GRAND AVE, WAUKESHA, WI, 53186",
+    "coordinates": {
+      "x": -88.231869362035,
+      "y": 42.997672587744
+    },
+    "checkedAt": "2026-12-26T21:49:01.500Z",
+    "checkedWithPostalCode": "53186"
+  },
+  "3230 WI-145, RICHFIELD, WI": {
+    "countyFips": null,
+    "checkedAt": "2026-12-26T21:49:01.896Z",
+    "checkedWithPostalCode": "53076"
+  },
+  "1610 LINCOLN AVE, WAUKESHA, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "1610 LINCOLN AVE, WAUKESHA, WI, 53186",
+    "coordinates": {
+      "x": -88.201459154194,
+      "y": 43.011198195096
+    },
+    "checkedAt": "2026-12-26T21:49:02.052Z",
+    "checkedWithPostalCode": "53186"
+  },
+  "2530 N GRANDVIEW BLVD, WAUKESHA, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "2530 N GRANDVIEW BLVD, WAUKESHA, WI, 53188",
+    "coordinates": {
+      "x": -88.256026203486,
+      "y": 43.038634366825
+    },
+    "checkedAt": "2026-12-26T21:49:02.054Z",
+    "checkedWithPostalCode": "53188"
+  },
+  "1505 E RACINE AVE, WAUKESHA, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "1505 E RACINE AVE, WAUKESHA, WI, 53186",
+    "coordinates": {
+      "x": -88.207431130641,
+      "y": 42.99737217511
+    },
+    "checkedAt": "2026-12-26T21:49:02.572Z",
+    "checkedWithPostalCode": "53186"
+  },
+  "21980 WATERTOWN RD, WAUKESHA, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "21980 WATERTOWN RD, WAUKESHA, WI, 53186",
+    "coordinates": {
+      "x": -88.185540707341,
+      "y": 43.049083777576
+    },
+    "checkedAt": "2026-12-26T21:49:02.582Z",
+    "checkedWithPostalCode": "53186"
+  },
+  "2302 E MORELAND BLVD, WAUKESHA, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "2302 E MORELAND BLVD, WAUKESHA, WI, 53186",
+    "coordinates": {
+      "x": -88.181174033934,
+      "y": 43.030604653516
+    },
+    "checkedAt": "2026-12-26T21:49:02.629Z",
+    "checkedWithPostalCode": "53186"
+  },
+  "13395 WATERTOWN PLANK RD, ELM GROVE, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "13395 WATERTOWN PLANK RD, ELM GROVE, WI, 53122",
+    "coordinates": {
+      "x": -88.078588069774,
+      "y": 43.043204603528
+    },
+    "checkedAt": "2026-12-26T21:49:03.155Z",
+    "checkedWithPostalCode": "53122"
+  },
+  "520 W SUNSET DR, WAUKESHA, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "520 E SUNSET DR, WAUKESHA, WI, 53189",
+    "coordinates": {
+      "x": -88.223745876002,
+      "y": 42.988416155278
+    },
+    "checkedAt": "2026-12-26T21:49:03.186Z",
+    "checkedWithPostalCode": "53189"
+  },
+  "717 N MAYFAIR RD, WAUWATOSA, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "717 N MAYFAIR RD, WAUWATOSA, WI, 53226",
+    "coordinates": {
+      "x": -88.047328733062,
+      "y": 43.038568106233
+    },
+    "checkedAt": "2026-12-26T21:49:03.218Z",
+    "checkedWithPostalCode": "53226"
+  },
+  "11190 PILGRIM RD, GERMANTOWN, WI": {
+    "countyFips": null,
+    "checkedAt": "2026-12-26T21:49:03.611Z",
+    "checkedWithPostalCode": "53022"
+  },
+  "805 CARDINAL LN, HARTLAND, WI": {
+    "countyFips": null,
+    "checkedAt": "2026-12-26T21:49:03.614Z",
+    "checkedWithPostalCode": "53029"
+  },
+  "400 SUMMIT AVE, WAUKESHA, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "400 SUMMIT AVE, WAUKESHA, WI, 53188",
+    "coordinates": {
+      "x": -88.239008297071,
+      "y": 43.018377375059
+    },
+    "checkedAt": "2026-12-26T21:49:04.115Z",
+    "checkedWithPostalCode": "53188"
+  },
+  "600 MEADOWBROOK RD, WAUKESHA, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "600 MEADOWBROOK RD, WAUKESHA, WI, 53188",
+    "coordinates": {
+      "x": -88.285677453256,
+      "y": 43.0319366878
+    },
+    "checkedAt": "2026-12-26T21:49:04.125Z",
+    "checkedWithPostalCode": "53188"
+  },
+  "N48W15636 LISBON RD, MENOMONEE FALLS, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "N48W15636 LISBON RD, MENOMONEE FALLS, WI, 53051",
+    "coordinates": {
+      "x": -88.106252559754,
+      "y": 43.104717892701
+    },
+    "checkedAt": "2026-12-26T21:49:04.133Z",
+    "checkedWithPostalCode": "53051"
+  },
+  "14035 W CAPITOL DR, BROOKFIELD, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "14035 W CAPITOL DR, BROOKFIELD, WI, 53005",
+    "coordinates": {
+      "x": -88.087131153127,
+      "y": 43.089549618883
+    },
+    "checkedAt": "2026-12-26T21:49:04.638Z",
+    "checkedWithPostalCode": "53005"
+  },
+  "N56W15654 SILVER SPRING DR, MENOMONEE FALLS, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "N56W15654 SILVER SPRING DR, MENOMONEE FALLS, WI, 53051",
+    "coordinates": {
+      "x": -88.106027326582,
+      "y": 43.119358374006
+    },
+    "checkedAt": "2026-12-26T21:49:04.682Z",
+    "checkedWithPostalCode": "53051"
+  },
+  "8431 W APPLETON AVE, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "8431 W APPLETON AVE, MILWAUKEE, WI, 53225",
+    "coordinates": {
+      "x": -88.016665765759,
+      "y": 43.105333754594
+    },
+    "checkedAt": "2026-12-26T21:49:04.694Z",
+    "checkedWithPostalCode": null
+  },
+  "N87W17245 MAIN ST, MENOMONEE FALLS, WI": {
+    "countyFips": null,
+    "checkedAt": "2026-12-26T21:49:05.092Z",
+    "checkedWithPostalCode": null
+  },
+  "9200 W BURLEIGH ST, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "9200 W BURLEIGH ST, MILWAUKEE, WI, 53222",
+    "coordinates": {
+      "x": -88.027667250908,
+      "y": 43.075110700453
+    },
+    "checkedAt": "2026-12-26T21:49:05.223Z",
+    "checkedWithPostalCode": null
+  },
+  "3106 N MAYFAIR RD, WAUWATOSA, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "3106 N MAYFAIR RD, WAUWATOSA, WI, 53222",
+    "coordinates": {
+      "x": -88.047828895141,
+      "y": 43.074945964808
+    },
+    "checkedAt": "2026-12-26T21:49:05.233Z",
+    "checkedWithPostalCode": "53222"
+  },
+  "W63N121 WASHINGTON AVE, CEDARBURG, WI": {
+    "countyFips": null,
+    "checkedAt": "2026-12-26T21:49:05.633Z",
+    "checkedWithPostalCode": "53012"
+  },
+  "N96WI17500 COUNTY LINE RD, GERMANTOWN, WI": {
+    "countyFips": null,
+    "checkedAt": "2026-12-26T21:49:05.655Z",
+    "checkedWithPostalCode": "53022"
+  },
+  "1299 WASHINGTON AVE, CEDARBURG, WI": {
+    "countyFips": "55089",
+    "matchedAddress": "1299 WASHINGTON AVE, CEDARBURG, WI, 53012",
+    "coordinates": {
+      "x": -88.007696076953,
+      "y": 43.3244256479
+    },
+    "checkedAt": "2026-12-26T21:49:05.737Z",
+    "checkedWithPostalCode": null
+  },
+  "2712 E SUMNER ST, HARTFORD, WI": {
+    "countyFips": null,
+    "checkedAt": "2026-12-26T21:49:06.132Z",
+    "checkedWithPostalCode": "53027"
+  },
+  "N56 W13920 SILVER SPRING DR, MENOMONEE FALLS, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "N56W13920 SILVER SPRING DR, MENOMONEE FALLS, WI, 53051",
+    "coordinates": {
+      "x": -88.084337933652,
+      "y": 43.119252492403
+    },
+    "checkedAt": "2026-12-26T21:49:06.256Z",
+    "checkedWithPostalCode": "53051"
+  },
+  "11522 N PORT WASHINGTON RD, MEQUON, WI": {
+    "countyFips": "55089",
+    "matchedAddress": "11522 N PORT WASHINGTON RD, MEQUON, WI, 53092",
+    "coordinates": {
+      "x": -87.923986047875,
+      "y": 43.227524791386
+    },
+    "checkedAt": "2026-12-26T21:49:06.766Z",
+    "checkedWithPostalCode": null
+  },
+  "7646 W APPLETON AVE, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "7646 W APPLETON AVE, MILWAUKEE, WI, 53222",
+    "coordinates": {
+      "x": -88.007504456508,
+      "y": 43.094266972291
+    },
+    "checkedAt": "2026-12-26T21:49:06.799Z",
+    "checkedWithPostalCode": null
+  },
+  "11155 N WAUWATOSA RD, MEQUON, WI": {
+    "countyFips": "55089",
+    "matchedAddress": "11155 WAUWATOSA RD, MEQUON, WI, 53097",
+    "coordinates": {
+      "x": -88.003695632601,
+      "y": 43.220849455423
+    },
+    "checkedAt": "2026-12-26T21:49:06.805Z",
+    "checkedWithPostalCode": null
+  },
+  "1306 APPLETON AVE, RICHFIELD, WI": {
+    "countyFips": null,
+    "checkedAt": "2026-12-26T21:49:07.201Z",
+    "checkedWithPostalCode": "53033"
+  },
+  "11800 W SILVER SPRING DR, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "11800 W SILVER SPRING DR, MILWAUKEE, WI, 53225",
+    "coordinates": {
+      "x": -88.059412481626,
+      "y": 43.117114800832
+    },
+    "checkedAt": "2026-12-26T21:49:07.342Z",
+    "checkedWithPostalCode": "53225"
+  },
+  "N128 W21760 HOLY HILL RD, GERMANTOWN, WI": {
+    "countyFips": null,
+    "checkedAt": "2026-12-26T21:49:07.769Z",
+    "checkedWithPostalCode": "53022"
+  },
+  "W232 N6116 WAUKESHA AVE, SUSSEX, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "W232N6116 WAUKESHA AVE, SUSSEX, WI, 53089",
+    "coordinates": {
+      "x": -88.209514650287,
+      "y": 43.129039172567
+    },
+    "checkedAt": "2026-12-26T21:49:07.860Z",
+    "checkedWithPostalCode": "53089"
+  },
+  "101 E BROADWAY ST, WAUKESHA, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "101 E BROADWAY ST, WAUKESHA, WI, 53186",
+    "coordinates": {
+      "x": -88.226593350724,
+      "y": 43.009571578506
+    },
+    "checkedAt": "2026-12-26T21:49:07.874Z",
+    "checkedWithPostalCode": "53186"
+  },
+  "W229 N2086 REDFORD BLVD, WAUKESHA, WI": {
+    "countyFips": null,
+    "checkedAt": "2026-12-26T21:49:08.271Z",
+    "checkedWithPostalCode": "53186"
+  },
+  "11507 W BLUEMOUND RD, WAUWATOSA, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "11507 W BLUEMOUND RD, WAUWATOSA, WI, 53226",
+    "coordinates": {
+      "x": -88.056259645982,
+      "y": 43.035756779367
+    },
+    "checkedAt": "2026-12-26T21:49:08.392Z",
+    "checkedWithPostalCode": "53226"
+  },
+  "1635 E MAIN ST, WAUKESHA, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "1635 E MAIN ST, WAUKESHA, WI, 53186",
+    "coordinates": {
+      "x": -88.203499134627,
+      "y": 43.019959162673
+    },
+    "checkedAt": "2026-12-26T21:49:08.393Z",
+    "checkedWithPostalCode": null
+  },
+  "500 S MAIN ST, WEST BEND, WI": {
+    "countyFips": "55131",
+    "matchedAddress": "500 S MAIN ST, WEST BEND, WI, 53095",
+    "coordinates": {
+      "x": -88.181129521849,
+      "y": 43.418101460439
+    },
+    "checkedAt": "2026-12-26T21:49:08.918Z",
+    "checkedWithPostalCode": "53095"
+  },
+  "2825 E WASHINGTON ST, WEST BEND, WI": {
+    "countyFips": "55131",
+    "matchedAddress": "2825 E WASHINGTON ST, WEST BEND, WI, 53095",
+    "coordinates": {
+      "x": -88.142130647468,
+      "y": 43.426668724558
+    },
+    "checkedAt": "2026-12-26T21:49:08.918Z",
+    "checkedWithPostalCode": "53095"
+  },
+  "12331 W NORTH AVE, WAUWATOSA, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "12331 W NORTH AVE, WAUWATOSA, WI, 53226",
+    "coordinates": {
+      "x": -88.066142203746,
+      "y": 43.059884813758
+    },
+    "checkedAt": "2026-12-26T21:49:08.923Z",
+    "checkedWithPostalCode": "53226"
+  },
+  "743 E SUMNER ST, HARTFORD, WI": {
+    "countyFips": "55131",
+    "matchedAddress": "743 E SUMNER ST, HARTFORD, WI, 53027",
+    "coordinates": {
+      "x": -88.368608378207,
+      "y": 43.316419948269
+    },
+    "checkedAt": "2026-12-26T21:49:09.414Z",
+    "checkedWithPostalCode": "53027"
+  },
+  "1516 N MAIN ST, WEST BEND, WI": {
+    "countyFips": "55131",
+    "matchedAddress": "1516 N MAIN ST, WEST BEND, WI, 53090",
+    "coordinates": {
+      "x": -88.186266952149,
+      "y": 43.440311041184
+    },
+    "checkedAt": "2026-12-26T21:49:09.451Z",
+    "checkedWithPostalCode": "53090"
+  },
+  "5105 HWY P, WEST BEND, WI": {
+    "countyFips": "55131",
+    "matchedAddress": "5105 CO RD P, WEST BEND, WI, 53095",
+    "coordinates": {
+      "x": -88.180749305805,
+      "y": 43.376123626208
+    },
+    "checkedAt": "2026-12-26T21:49:09.464Z",
+    "checkedWithPostalCode": "53095"
+  },
+  "45 S MAIN ST, HARTFORD, WI": {
+    "countyFips": "55131",
+    "matchedAddress": "45 S MAIN ST, HARTFORD, WI, 53027",
+    "coordinates": {
+      "x": -88.378988560405,
+      "y": 43.316264654299
+    },
+    "checkedAt": "2026-12-26T21:49:10.023Z",
+    "checkedWithPostalCode": null
+  },
+  "1136 E COMMERCE BLVD, SLINGER, WI": {
+    "countyFips": "55131",
+    "matchedAddress": "1136 E COMMERCE BLVD, SLINGER, WI, 53086",
+    "coordinates": {
+      "x": -88.279824912969,
+      "y": 43.323914912328
+    },
+    "checkedAt": "2026-12-26T21:49:10.082Z",
+    "checkedWithPostalCode": "53086"
+  },
+  "403 E WISCONSIN AVE, OCONOMOWOC, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "403 E WISCONSIN AVE, OCONOMOWOC, WI, 53066",
+    "coordinates": {
+      "x": -88.494637528844,
+      "y": 43.109481496464
+    },
+    "checkedAt": "2026-12-26T21:49:10.226Z",
+    "checkedWithPostalCode": "53066"
+  },
+  "104 KETTLE MORAINE DR N, SLINGER, WI": {
+    "countyFips": "55131",
+    "matchedAddress": "104 KETTLE MORAINE DR N, SLINGER, WI, 53086",
+    "coordinates": {
+      "x": -88.284816448833,
+      "y": 43.334501788751
+    },
+    "checkedAt": "2026-12-26T21:49:10.751Z",
+    "checkedWithPostalCode": "53086"
+  },
+  "10355 N PORT WASHINGTON RD, MEQUON, WI": {
+    "countyFips": "55089",
+    "matchedAddress": "10355 N PORT WASHINGTON RD, MEQUON, WI, 53092",
+    "coordinates": {
+      "x": -87.924368930146,
+      "y": 43.205830091704
+    },
+    "checkedAt": "2026-12-26T21:49:10.755Z",
+    "checkedWithPostalCode": null
+  },
+  "5022 ADDISON RD, HARTFORD, WI": {
+    "countyFips": "55131",
+    "matchedAddress": "5022 ADDISON RD, HARTFORD, WI, 53027",
+    "coordinates": {
+      "x": -88.305504210675,
+      "y": 43.379046947129
+    },
+    "checkedAt": "2026-12-26T21:49:10.755Z",
+    "checkedWithPostalCode": null
+  },
+  "11210 N PORT WASHINGTON RD, MEQUON, WI": {
+    "countyFips": "55089",
+    "matchedAddress": "11210 N PORT WASHINGTON RD, MEQUON, WI, 53092",
+    "coordinates": {
+      "x": -87.923872034352,
+      "y": 43.221494841152
+    },
+    "checkedAt": "2026-12-26T21:49:11.274Z",
+    "checkedWithPostalCode": null
+  },
+  "11147 N PORT WASHINGTON RD, MEQUON, WI": {
+    "countyFips": "55089",
+    "matchedAddress": "11147 N PORT WASHINGTON RD, MEQUON, WI, 53092",
+    "coordinates": {
+      "x": -87.924286160457,
+      "y": 43.220470043967
+    },
+    "checkedAt": "2026-12-26T21:49:11.288Z",
+    "checkedWithPostalCode": "53092"
+  },
+  "1650 N MAIN ST, WEST BEND, WI": {
+    "countyFips": "55131",
+    "matchedAddress": "1650 N MAIN ST, WEST BEND, WI, 53090",
+    "coordinates": {
+      "x": -88.187049938916,
+      "y": 43.442063327761
+    },
+    "checkedAt": "2026-12-26T21:49:11.292Z",
+    "checkedWithPostalCode": "53090"
+  },
+  "9109 W BURLEIGH ST, WAUWATOSA, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "9109 W BURLEIGH ST, WAUWATOSA, WI, 53222",
+    "coordinates": {
+      "x": -88.026466328757,
+      "y": 43.075014061013
+    },
+    "checkedAt": "2026-12-26T21:49:11.819Z",
+    "checkedWithPostalCode": "53222"
+  },
+  "1512 W WASHINGTON ST, WEST BEND, WI": {
+    "countyFips": "55131",
+    "matchedAddress": "1512 W WASHINGTON ST, WEST BEND, WI, 53095",
+    "coordinates": {
+      "x": -88.197111669179,
+      "y": 43.427073410823
+    },
+    "checkedAt": "2026-12-26T21:49:11.821Z",
+    "checkedWithPostalCode": "53095"
+  },
+  "1700 E WASHINGTON ST, WEST BEND, WI": {
+    "countyFips": "55131",
+    "matchedAddress": "1700 E WASHINGTON ST, WEST BEND, WI, 53095",
+    "coordinates": {
+      "x": -88.157569589819,
+      "y": 43.426808942187
+    },
+    "checkedAt": "2026-12-26T21:49:11.836Z",
+    "checkedWithPostalCode": "53090"
+  },
+  "910 W SAINT PAUL AVE, WAUKESHA, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "910 W SAINT PAUL AVE, WAUKESHA, WI, 53188",
+    "coordinates": {
+      "x": -88.244023570398,
+      "y": 43.007388155504
+    },
+    "checkedAt": "2026-12-26T21:49:12.342Z",
+    "checkedWithPostalCode": "53188"
+  },
+  "5931 N 91ST ST, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "5931 N 91ST ST, MILWAUKEE, WI, 53225",
+    "coordinates": {
+      "x": -88.025781016737,
+      "y": 43.125263409684
+    },
+    "checkedAt": "2026-12-26T21:49:12.385Z",
+    "checkedWithPostalCode": null
+  },
+  "1809 W SAINT PAUL AVE, WAUKESHA, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "1809 W SAINT PAUL AVE, WAUKESHA, WI, 53188",
+    "coordinates": {
+      "x": -88.25507592475,
+      "y": 43.001011375797
+    },
+    "checkedAt": "2026-12-26T21:49:12.385Z",
+    "checkedWithPostalCode": "53188"
+  },
+  "10360 N CEDARBURG RD, MEQUON, WI": {
+    "countyFips": "55089",
+    "matchedAddress": "10360 N CEDARBURG RD, MEQUON, WI, 53092",
+    "coordinates": {
+      "x": -87.977231286449,
+      "y": 43.215864594357
+    },
+    "checkedAt": "2026-12-26T21:49:12.905Z",
+    "checkedWithPostalCode": null
+  },
+  "529 W SUMNER ST, HARTFORD, WI": {
+    "countyFips": "55131",
+    "matchedAddress": "529 W SUMNER ST, HARTFORD, WI, 53027",
+    "coordinates": {
+      "x": -88.386868644232,
+      "y": 43.317748832966
+    },
+    "checkedAt": "2026-12-26T21:49:12.924Z",
+    "checkedWithPostalCode": "53027"
+  },
+  "17145 W GREENFIELD AVE, NEW BERLIN, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "17145 W GREENFIELD AVE, NEW BERLIN, WI, 53151",
+    "coordinates": {
+      "x": -88.125924850629,
+      "y": 43.016764987869
+    },
+    "checkedAt": "2026-12-26T21:49:12.945Z",
+    "checkedWithPostalCode": "53146"
+  },
+  "W63N121 WASHINGTON AVENUE, CEDARBURG, WI": {
+    "countyFips": null,
+    "checkedAt": "2026-12-26T21:49:13.346Z",
+    "checkedWithPostalCode": "53012"
+  },
+  "N87W17245 MAIN STREET, MENOMONEE FALLS, WI": {
+    "countyFips": null,
+    "checkedAt": "2026-12-26T21:49:13.346Z",
+    "checkedWithPostalCode": "53051"
+  },
+  "N64 W24925 MAIN STREET, SUSSEX, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "N64W24925 MAIN ST, SUSSEX, WI, 53089",
+    "coordinates": {
+      "x": -88.242338155393,
+      "y": 43.136396741176
+    },
+    "checkedAt": "2026-12-26T21:49:13.485Z",
+    "checkedWithPostalCode": "53089"
+  },
+  "1604 WISCONSIN AVE, GRAFTON, WI": {
+    "countyFips": "55089",
+    "matchedAddress": "1604 WISCONSIN AVE, GRAFTON, WI, 53024",
+    "coordinates": {
+      "x": -87.954571011848,
+      "y": 43.314464304983
+    },
+    "checkedAt": "2026-12-26T21:49:13.991Z",
+    "checkedWithPostalCode": "53024"
+  },
+  "N64 W23270 MAIN ST, SUSSEX, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "N64W23270 MAIN ST, SUSSEX, WI, 53089",
+    "coordinates": {
+      "x": -88.209123191123,
+      "y": 43.133768109079
+    },
+    "checkedAt": "2026-12-26T21:49:14.623Z",
+    "checkedWithPostalCode": null
+  },
+  "5125 W BROWN DEER RD, BROWN DEER, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "5125 W BROWN DEER RD, BROWN DEER, WI, 53223",
+    "coordinates": {
+      "x": -87.974919031397,
+      "y": 43.177620579942
+    },
+    "checkedAt": "2026-12-26T21:49:14.633Z",
+    "checkedWithPostalCode": null
+  },
+  "N52 W23206 LISBON RD, SUSSEX, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "N52W23206 LISBON RD, SUSSEX, WI, 53089",
+    "coordinates": {
+      "x": -88.208535297946,
+      "y": 43.112011598111
+    },
+    "checkedAt": "2026-12-26T21:49:14.636Z",
+    "checkedWithPostalCode": "53089"
+  },
+  "8806 W NORTH AVE, WAUWATOSA, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "8806 W NORTH AVE, WAUWATOSA, WI, 53226",
+    "coordinates": {
+      "x": -88.022741640551,
+      "y": 43.060571835019
+    },
+    "checkedAt": "2026-12-26T21:49:15.170Z",
+    "checkedWithPostalCode": "53226"
+  },
+  "1229 S MAIN ST, WEST BEND, WI": {
+    "countyFips": "55131",
+    "matchedAddress": "1229 S MAIN ST, WEST BEND, WI, 53095",
+    "coordinates": {
+      "x": -88.181090179276,
+      "y": 43.404644268008
+    },
+    "checkedAt": "2026-12-26T21:49:15.179Z",
+    "checkedWithPostalCode": "53095"
+  },
+  "N62 W23456 SILVER SPRING DR, SUSSEX, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "N62W23456 SILVER SPRING DR, SUSSEX, WI, 53089",
+    "coordinates": {
+      "x": -88.213312186773,
+      "y": 43.131098918294
+    },
+    "checkedAt": "2026-12-26T21:49:15.231Z",
+    "checkedWithPostalCode": "53089"
+  },
+  "100 BADGER RD, KEWASKUM, WI": {
+    "countyFips": "55131",
+    "matchedAddress": "100 BADGER RD, KEWASKUM, WI, 53040",
+    "coordinates": {
+      "x": -88.215897780021,
+      "y": 43.497014702709
+    },
+    "checkedAt": "2026-12-26T21:49:15.761Z",
+    "checkedWithPostalCode": "53040"
+  },
+  "1717 STATE ROAD 83, HARTFORD, WI": {
+    "countyFips": "55131",
+    "matchedAddress": "1717 STATE HWY 83, HARTFORD, WI, 53027",
+    "coordinates": {
+      "x": -88.37097053134,
+      "y": 43.252255022992
+    },
+    "checkedAt": "2026-12-26T21:49:15.793Z",
+    "checkedWithPostalCode": "53027"
+  },
+  "20093 W MAIN ST, LANNON, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "20093 W MAIN ST, LANNON, WI, 53046",
+    "coordinates": {
+      "x": -88.160611571523,
+      "y": 43.151758845756
+    },
+    "checkedAt": "2026-12-26T21:49:15.835Z",
+    "checkedWithPostalCode": "53046"
+  },
+  "432 HIGHWAY 33, WEST BEND, WI": {
+    "countyFips": "55131",
+    "matchedAddress": "432 STATE HWY 33, WEST BEND, WI, 53095",
+    "coordinates": {
+      "x": -88.172759192468,
+      "y": 43.426810932139
+    },
+    "checkedAt": "2026-12-26T21:49:16.367Z",
+    "checkedWithPostalCode": "53095"
+  },
+  "5656 N 76TH ST, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "5656 N 76TH ST, MILWAUKEE, WI, 53218",
+    "coordinates": {
+      "x": -88.005909594342,
+      "y": 43.120902114234
+    },
+    "checkedAt": "2026-12-26T21:49:16.403Z",
+    "checkedWithPostalCode": null
+  },
+  "446 S SCHUYLER ST, NEOSHO, WI": {
+    "countyFips": "55027",
+    "matchedAddress": "446 S SCHUYLER ST, NEOSHO, WI, 53059",
+    "coordinates": {
+      "x": -88.518477575441,
+      "y": 43.307626847205
+    },
+    "checkedAt": "2026-12-26T21:49:16.429Z",
+    "checkedWithPostalCode": "53059"
+  },
+  "7311 W CAPITOL DR, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "7311 W CAPITOL DR, MILWAUKEE, WI, 53216",
+    "coordinates": {
+      "x": -88.003025412191,
+      "y": 43.089801928713
+    },
+    "checkedAt": "2026-12-26T21:49:16.967Z",
+    "checkedWithPostalCode": "53216"
+  },
+  "N64W24925 MAIN ST, SUSSEX, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "N64W24925 MAIN ST, SUSSEX, WI, 53089",
+    "coordinates": {
+      "x": -88.242338155393,
+      "y": 43.136396741176
+    },
+    "checkedAt": "2026-12-26T21:49:16.970Z",
+    "checkedWithPostalCode": "53089"
+  },
+  "1292 OCONOMOWOC PKWY, OCONOMOWOC, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "1292 OCONOOWOC PKWY E, OCONOMOWOC, WI, 53066",
+    "coordinates": {
+      "x": -88.471457045635,
+      "y": 43.081650531048
+    },
+    "checkedAt": "2026-12-26T21:49:16.989Z",
+    "checkedWithPostalCode": "53066"
+  },
+  "405 RYAN ST, PEWAUKEE, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "405 RYAN ST, PEWAUKEE, WI, 53072",
+    "coordinates": {
+      "x": -88.275013059559,
+      "y": 43.088447342034
+    },
+    "checkedAt": "2026-12-26T21:49:17.537Z",
+    "checkedWithPostalCode": "53072"
+  },
+  "603 CAPITOL DR, PEWAUKEE, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "603 CAPITOL DR, PEWAUKEE, WI, 53072",
+    "coordinates": {
+      "x": -88.254795616674,
+      "y": 43.08327733507
+    },
+    "checkedAt": "2026-12-26T21:49:17.627Z",
+    "checkedWithPostalCode": "53072"
+  },
+  "1220 BROWN ST, OCONOMOWOC, WI": {
+    "countyFips": null,
+    "checkedAt": "2026-12-26T21:49:18.026Z",
+    "checkedWithPostalCode": "53066"
+  },
+  "1004 SUMMIT AVE, OCONOMOWOC, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "1004 SUMMIT AVE, OCONOMOWOC, WI, 53066",
+    "coordinates": {
+      "x": -88.482296559749,
+      "y": 43.097881764698
+    },
+    "checkedAt": "2026-12-26T21:49:18.160Z",
+    "checkedWithPostalCode": "53066"
+  },
+  "500 ARCADIAN AVE, WAUKESHA, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "500 ARCADIAN AVE, WAUKESHA, WI, 53186",
+    "coordinates": {
+      "x": -88.221580664066,
+      "y": 43.011945989239
+    },
+    "checkedAt": "2026-12-26T21:49:18.173Z",
+    "checkedWithPostalCode": "53188"
+  },
+  "14001 W GREENFIELD AVE, NEW BERLIN, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "14001 W GREENFIELD AVE, NEW BERLIN, WI, 53151",
+    "coordinates": {
+      "x": -88.087354816277,
+      "y": 43.016459024448
+    },
+    "checkedAt": "2026-12-26T21:49:18.716Z",
+    "checkedWithPostalCode": null
+  },
+  "1706 WISCONSIN AVE, GRAFTON, WI": {
+    "countyFips": "55089",
+    "matchedAddress": "1706 WISCONSIN AVE, GRAFTON, WI, 53024",
+    "coordinates": {
+      "x": -87.955899508158,
+      "y": 43.312652200039
+    },
+    "checkedAt": "2026-12-26T21:49:18.719Z",
+    "checkedWithPostalCode": "53024"
+  },
+  "2694 SUN VALLEY DR, DELAFIELD, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "2694 SUN VALLEY DR, DELAFIELD, WI, 53018",
+    "coordinates": {
+      "x": -88.374126793031,
+      "y": 43.050393894313
+    },
+    "checkedAt": "2026-12-26T21:49:18.788Z",
+    "checkedWithPostalCode": "53018"
+  },
+  "1605 SUMMIT AVE, WAUKESHA, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "1605 SUMMIT AVE, WAUKESHA, WI, 53188",
+    "coordinates": {
+      "x": -88.254002754457,
+      "y": 43.021751965009
+    },
+    "checkedAt": "2026-12-26T21:49:19.307Z",
+    "checkedWithPostalCode": "53188"
+  },
+  "8712 W LISBON AVE, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "8712 W LISBON AVE, MILWAUKEE, WI, 53222",
+    "coordinates": {
+      "x": -88.021484009292,
+      "y": 43.082595252915
+    },
+    "checkedAt": "2026-12-26T21:49:19.323Z",
+    "checkedWithPostalCode": "53222"
+  },
+  "8200 W BROWN DEER RD, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "8200 W BROWN DEER RD, MILWAUKEE, WI, 53224",
+    "coordinates": {
+      "x": -88.011618203349,
+      "y": 43.177981827888
+    },
+    "checkedAt": "2026-12-26T21:49:19.356Z",
+    "checkedWithPostalCode": null
+  },
+  "5501 N LOVERS LN RD, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "5501 N LOVERS LANE RD, MILWAUKEE, WI, 53225",
+    "coordinates": {
+      "x": -88.055764118565,
+      "y": 43.117168601622
+    },
+    "checkedAt": "2026-12-26T21:49:19.910Z",
+    "checkedWithPostalCode": null
+  },
+  "1709 SUMMIT AVE, WAUKESHA, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "1709 SUMMIT AVE, WAUKESHA, WI, 53188",
+    "coordinates": {
+      "x": -88.25501640704,
+      "y": 43.021798368105
+    },
+    "checkedAt": "2026-12-26T21:49:19.912Z",
+    "checkedWithPostalCode": "53188"
+  },
+  "246 S MAIN ST, THIENSVILLE, WI": {
+    "countyFips": "55089",
+    "matchedAddress": "246 S MAIN ST, THIENSVILLE, WI, 53092",
+    "coordinates": {
+      "x": -87.984351829286,
+      "y": 43.226859835225
+    },
+    "checkedAt": "2026-12-26T21:49:19.958Z",
+    "checkedWithPostalCode": null
+  },
+  "523 MAIN ST, ALLENTON, WI": {
+    "countyFips": "55131",
+    "matchedAddress": "523 MAIN ST, ALLENTON, WI, 53002",
+    "coordinates": {
+      "x": -88.343642023873,
+      "y": 43.42074958459
+    },
+    "checkedAt": "2026-12-26T21:49:20.457Z",
+    "checkedWithPostalCode": "53002"
   }
 }

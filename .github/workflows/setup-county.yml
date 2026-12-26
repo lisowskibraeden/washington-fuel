@@ -1,0 +1,118 @@
+name: Set up county
+on:
+  workflow_dispatch:
+    inputs:
+      county:
+        description: 'County this site should cover. Choosing a different county resets the saved data.'
+        type: choice
+        required: true
+        options:
+          - Adams
+          - Ashland
+          - Barron
+          - Bayfield
+          - Brown
+          - Buffalo
+          - Burnett
+          - Calumet
+          - Chippewa
+          - Clark
+          - Columbia
+          - Crawford
+          - Dane
+          - Dodge
+          - Door
+          - Douglas
+          - Dunn
+          - Eau Claire
+          - Florence
+          - Fond du Lac
+          - Forest
+          - Grant
+          - Green
+          - Green Lake
+          - Iowa
+          - Iron
+          - Jackson
+          - Jefferson
+          - Juneau
+          - Kenosha
+          - Kewaunee
+          - La Crosse
+          - Lafayette
+          - Langlade
+          - Lincoln
+          - Manitowoc
+          - Marathon
+          - Marinette
+          - Marquette
+          - Menominee
+          - Milwaukee
+          - Monroe
+          - Oconto
+          - Oneida
+          - Outagamie
+          - Ozaukee
+          - Pepin
+          - Pierce
+          - Polk
+          - Portage
+          - Price
+          - Racine
+          - Richland
+          - Rock
+          - Rusk
+          - Sauk
+          - Sawyer
+          - Shawano
+          - Sheboygan
+          - St. Croix
+          - Taylor
+          - Trempealeau
+          - Vernon
+          - Vilas
+          - Walworth
+          - Washburn
+          - Washington
+          - Waukesha
+          - Waupaca
+          - Waushara
+          - Winnebago
+          - Wood
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: fuel-update-and-pages
+  cancel-in-progress: false
+jobs:
+  setup:
+    if: github.event.repository.is_template == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Apply county settings
+        env:
+          COUNTY: ${{ inputs.county }}
+        run: |
+          node scripts/setup.mjs "$COUNTY"
+          npm test
+      - name: Save
+        env:
+          COUNTY: ${{ inputs.county }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          if git diff --cached --quiet; then echo 'Already set up for this county.'; else git commit -m "Set up $COUNTY County" && git push origin HEAD:main; fi
+      - name: Start the first update
+        if: vars.ENABLE_FREE_UPDATES == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run update-and-deploy.yml --ref main

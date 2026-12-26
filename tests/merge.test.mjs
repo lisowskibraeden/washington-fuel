@@ -1,0 +1,39 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {combineStations,sameStore} from '../scripts/merge.mjs';
+import {eligibleStations} from '../scripts/core.mjs';
+import {COUNTY} from '../site/county.js';
+const now=Date.parse('2026-12-21T20:00:00Z'),ago=h=>new Date(now-h*3600e3).toISOString();
+const gb=(id,name,address,city,h,price=3)=>({id,name,address,city,state:'WI',fuel:'regular',price,reportedAt:ago(h),observedAt:ago(0),payment:'credit',source:'GasBuddy',countyFips:COUNTY.fips});
+const kt=(id,address,city,h=0,price=3.1)=>({id:`kwiktrip:${id}`,name:`Kwik Trip #${id}`,address,city,state:'WI',fuel:'regular',price,reportedAt:null,observedAt:ago(h),timeBasis:'retrieved',payment:'unspecified',source:'Kwik Trip',countyFips:COUNTY.fips});
+test('a GasBuddy outage keeps earlier GasBuddy reports with their original times',()=>{
+ const shell=gb('1','Shell','1 Main St','Madison',5),old=gb('2','BP','2 Main St','Madison',30);
+ const merged=combineStations([shell,old],[kt(9,'9 TOWER DR','SUN PRAIRIE')],{now});
+ assert.equal(merged.find(s=>s.id==='1').reportedAt,shell.reportedAt);
+ assert.deepEqual(eligibleStations(merged,{now}).map(s=>s.id).sort(),['1','kwiktrip:9']);
+});
+test('a Kwik Trip outage keeps earlier store-feed quotes, and week-old reports are dropped',()=>{
+ const merged=combineStations([kt(9,'9 TOWER DR','SUN PRAIRIE',4),gb('2','BP','2 Main St','Madison',8*24)],[gb('1','Shell','1 Main St','Madison',1)],{now});
+ assert.deepEqual(merged.map(s=>s.id).sort(),['1','kwiktrip:9']);
+});
+test('one store listed by both sources appears once, using the newer quote',()=>{
+ const a=gb('5','Kwik Trip','9 Tower Dr','Sun Prairie',3);
+ assert.deepEqual(combineStations([],[a,kt(9,'9 TOWER DR','SUN PRAIRIE')],{now}).map(s=>s.id),['kwiktrip:9']);
+ assert.deepEqual(combineStations([],[a,kt(9,'9 TOWER DR','SUN PRAIRIE',10)],{now}).map(s=>s.id),['5']);
+});
+test('store matching tolerates spelling differences but not other stores or brands',()=>{
+ const g=(address,city,name='Kwik Trip')=>gb('5',name,address,city,1);
+ assert.ok(sameStore(g('4848 Cty Hwy V','De Forest'),kt(557,'4848 COUNTY ROAD V','DEFOREST')));
+ assert.ok(sameStore(g('2402 W Broadway','Madison'),kt(965,'2402 W BROADWAY','MONONA')));
+ assert.ok(!sameStore(g('916 Janesville St','Oregon'),kt(372,'951 JANESVILLE ST','OREGON')));
+ assert.ok(!sameStore(g('401 North Main St','Verona'),kt(1,'401 NORTH TOWNE RD','DEFOREST')));
+ assert.ok(!sameStore(g('9 Tower Dr','Sun Prairie','Shell'),kt(9,'9 TOWER DR','SUN PRAIRIE')));
+});
+test('grid addresses and Stop N Go stores match across sources',()=>{
+ const g=(address,city,name='Kwik Trip')=>gb('5',name,address,city,1);
+ const other=(name,address,city)=>({...kt(1,address,city),name});
+ assert.ok(sameStore(g('N112W18741 Mequon Rd','Germantown'),kt(631,'N112W18741 MEQUON RD','GERMANTOWN')));
+ assert.ok(sameStore(g('W164 N11233 Squire Dr','Germantown','Speedway'),other('Speedway','W164N11233 Squire Drive','Germantown')));
+ assert.ok(!sameStore(g('W188N10963 Maple Rd','Germantown'),kt(631,'N112W18741 MEQUON RD','GERMANTOWN')));
+ assert.ok(sameStore(g('806 GRAND AVE','Hartford','Stop-N-Go'),other('Stop N Go #1528','806 GRAND AVE','HARTFORD')));
+});

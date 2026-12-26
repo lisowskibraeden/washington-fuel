@@ -1,0 +1,1155 @@
+{
+ "adams": {
+  "name": "Adams",
+  "slug": "adams",
+  "fips": "55001",
+  "seat": "Friendship",
+  "zip": "53934",
+  "lat": 43.9453,
+  "lon": -89.8134,
+  "radiusKm": 43,
+  "terminal": {
+   "id": "965",
+   "city": "Junction City, WI",
+   "product": "ULC10"
+  },
+  "towns": ["friendship", "adams-county", "adams", "arkdale", "grand-marsh", "oxford", "dellwood"]
+ },
+ "ashland": {
+  "name": "Ashland",
+  "slug": "ashland",
+  "fips": "55003",
+  "seat": "Ashland",
+  "zip": "54806",
+  "lat": 46.5293,
+  "lon": -90.6147,
+  "radiusKm": 71,
+  "terminal": {
+   "id": "971",
+   "city": "Superior, WI",
+   "product": "ULC10"
+  },
+  "towns": ["ashland", "ashland-county", "clam-lake", "butternut", "glidden", "high-bridge", "marengo", "mellen", "la-pointe", "odanah"]
+ },
+ "barron": {
+  "name": "Barron",
+  "slug": "barron",
+  "fips": "55005",
+  "seat": "Barron",
+  "zip": "54812",
+  "lat": 45.4232,
+  "lon": -91.8484,
+  "radiusKm": 39,
+  "terminal": {
+   "id": "961",
+   "city": "Chippewa Falls, WI",
+   "product": "ULC10"
+  },
+  "towns": ["barron", "barron-county", "rice-lake", "cumberland", "chetek", "cameron", "turtle-lake", "almena", "barronett", "comstock", "dallas", "haugen", "mikana", "prairie-farm", "brill"]
+ },
+ "bayfield": {
+  "name": "Bayfield",
+  "slug": "bayfield",
+  "fips": "55007",
+  "seat": "Washburn",
+  "zip": "54891",
+  "lat": 46.5584,
+  "lon": -91.1511,
+  "radiusKm": 60,
+  "terminal": {
+   "id": "971",
+   "city": "Superior, WI",
+   "product": "ULC10"
+  },
+  "towns": ["washburn", "bayfield-county", "iron-river", "bayfield", "cable", "cornucopia", "drummond", "grand-view", "herbster", "mason", "port-wing", "benoit"]
+ },
+ "brown": {
+  "name": "Brown",
+  "slug": "brown",
+  "fips": "55009",
+  "seat": "Green Bay",
+  "zip": "54301",
+  "lat": 44.46,
+  "lon": -88.0038,
+  "radiusKm": 36,
+  "terminal": {
+   "id": "963",
+   "city": "Green Bay, WI",
+   "product": "ULC10"
+  },
+  "towns": ["green-bay", "brown-county", "de-pere", "ashwaubenon", "denmark", "howard", "greenleaf", "suamico", "kaukauna", "bellevue", "pulaski", "new-franken", "oneida", "wrightstown"]
+ },
+ "buffalo": {
+  "name": "Buffalo",
+  "slug": "buffalo",
+  "fips": "55011",
+  "seat": "Alma",
+  "zip": "54610",
+  "lat": 44.3103,
+  "lon": -91.8065,
+  "radiusKm": 44,
+  "terminal": {
+   "id": "513",
+   "city": "Rochester, MN",
+   "product": "ULC10"
+  },
+  "towns": ["alma", "buffalo-county", "mondovi", "fountain-city", "cochrane", "nelson", "gilmanton"]
+ },
+ "burnett": {
+  "name": "Burnett",
+  "slug": "burnett",
+  "fips": "55013",
+  "seat": "Siren",
+  "zip": "54872",
+  "lat": 45.8987,
+  "lon": -92.4585,
+  "radiusKm": 49,
+  "terminal": {
+   "id": "971",
+   "city": "Superior, WI",
+   "product": "ULC10"
+  },
+  "towns": ["siren", "burnett-county", "webster", "danbury", "grantsburg", "hertel"]
+ },
+ "calumet": {
+  "name": "Calumet",
+  "slug": "calumet",
+  "fips": "55015",
+  "seat": "Chilton",
+  "zip": "53014",
+  "lat": 44.0678,
+  "lon": -88.2231,
+  "radiusKm": 30,
+  "terminal": {
+   "id": "963",
+   "city": "Green Bay, WI",
+   "product": "ULC10"
+  },
+  "towns": ["chilton", "calumet-county", "appleton", "brillion", "new-holstein", "sherwood", "hilbert", "forest-junction", "potter", "stockbridge"]
+ },
+ "chippewa": {
+  "name": "Chippewa",
+  "slug": "chippewa",
+  "fips": "55017",
+  "seat": "Chippewa Falls",
+  "zip": "54729",
+  "lat": 45.074,
+  "lon": -91.2939,
+  "radiusKm": 43,
+  "terminal": {
+   "id": "961",
+   "city": "Chippewa Falls, WI",
+   "product": "ULC10"
+  },
+  "towns": ["chippewa-falls", "chippewa-county", "bloomer", "stanley", "cornell", "new-auburn", "cadott", "boyd", "jim-falls", "eau-claire", "holcombe"]
+ },
+ "clark": {
+  "name": "Clark",
+  "slug": "clark",
+  "fips": "55019",
+  "seat": "Neillsville",
+  "zip": "54456",
+  "lat": 44.7281,
+  "lon": -90.6192,
+  "radiusKm": 47,
+  "terminal": {
+   "id": "961",
+   "city": "Chippewa Falls, WI",
+   "product": "ULC10"
+  },
+  "towns": ["neillsville", "clark-county", "greenwood", "loyal", "abbotsford", "chili", "colby", "curtiss", "dorchester", "granton", "humbird", "owen", "thorp", "unity", "willard", "withee"]
+ },
+ "columbia": {
+  "name": "Columbia",
+  "slug": "columbia",
+  "fips": "55021",
+  "seat": "Portage",
+  "zip": "53901",
+  "lat": 43.464,
+  "lon": -89.3963,
+  "radiusKm": 43,
+  "terminal": {
+   "id": "967",
+   "city": "Madison, WI",
+   "product": "ULC10"
+  },
+  "towns": ["portage", "columbia-county", "lodi", "columbus", "pardeeville", "fall-river", "cambria", "poynette", "arlington", "rio", "doylestown", "friesland", "randolph", "wyocena"]
+ },
+ "crawford": {
+  "name": "Crawford",
+  "slug": "crawford",
+  "fips": "55023",
+  "seat": "Prairie du Chien",
+  "zip": "53821",
+  "lat": 43.2049,
+  "lon": -90.9385,
+  "radiusKm": 38,
+  "terminal": {
+   "id": "291",
+   "city": "Dubuque, IA",
+   "product": "ULC10"
+  },
+  "towns": ["prairie-du-chien", "crawford-county", "ferryville", "eastman", "gays-mills", "soldiers-grove", "steuben", "wauzeka", "lynxville", "mount-sterling", "seneca"]
+ },
+ "dane": {
+  "name": "Dane",
+  "slug": "dane",
+  "fips": "55025",
+  "seat": "Madison",
+  "zip": "53703",
+  "lat": 43.0731,
+  "lon": -89.4012,
+  "radiusKm": 47,
+  "terminal": {
+   "id": "967",
+   "city": "Madison, WI",
+   "product": "ULC10"
+  },
+  "towns": ["madison", "dane-county", "black-earth", "blue-mounds", "cottage-grove", "cross-plains", "dane", "deforest", "deerfield", "fitchburg", "marshall", "mazomanie", "mcfarland", "middleton", "monona", "mount-horeb", "oregon", "rockdale", "stoughton", "sun-prairie", "verona", "waunakee", "windsor", "belleville", "brooklyn", "cambridge", "maple-bluff", "shorewood-hills", "westport", "token-creek"],
+  "addressPoints": "dane"
+ },
+ "dodge": {
+  "name": "Dodge",
+  "slug": "dodge",
+  "fips": "55027",
+  "seat": "Juneau",
+  "zip": "53039",
+  "lat": 43.4141,
+  "lon": -88.7048,
+  "radiusKm": 40,
+  "terminal": {
+   "id": "973",
+   "city": "Waupun, WI",
+   "product": "ULC10"
+  },
+  "towns": ["juneau", "dodge-county", "beaver-dam", "mayville", "watertown", "horicon", "hustisford", "waupun", "fox-lake", "hartford", "reeseville", "brownsville", "burnett", "iron-ridge", "lomira", "lowell", "neosho", "randolph", "rubicon", "theresa", "woodland", "ashippun", "clyman", "lebanon"]
+ },
+ "door": {
+  "name": "Door",
+  "slug": "door",
+  "fips": "55029",
+  "seat": "Sturgeon Bay",
+  "zip": "54235",
+  "lat": 45.0521,
+  "lon": -87.2707,
+  "radiusKm": 61,
+  "terminal": {
+   "id": "963",
+   "city": "Green Bay, WI",
+   "product": "ULC10"
+  },
+  "towns": ["sturgeon-bay", "door-county", "forestville", "brussels", "baileys-harbor", "egg-harbor", "ellison-bay", "fish-creek", "sister-bay", "washington-island", "ephraim", "maplewood"]
+ },
+ "douglas": {
+  "name": "Douglas",
+  "slug": "douglas",
+  "fips": "55031",
+  "seat": "Superior",
+  "zip": "54880",
+  "lat": 46.4573,
+  "lon": -91.9226,
+  "radiusKm": 49,
+  "terminal": {
+   "id": "971",
+   "city": "Superior, WI",
+   "product": "ULC10"
+  },
+  "towns": ["superior", "douglas-county", "solon-springs", "brule", "foxboro", "gordon", "lake-nebagamon", "maple", "poplar", "south-range", "hawthorne", "wascott"]
+ },
+ "dunn": {
+  "name": "Dunn",
+  "slug": "dunn",
+  "fips": "55033",
+  "seat": "Menomonie",
+  "zip": "54751",
+  "lat": 44.9466,
+  "lon": -91.9034,
+  "radiusKm": 41,
+  "terminal": {
+   "id": "961",
+   "city": "Chippewa Falls, WI",
+   "product": "ULC10"
+  },
+  "towns": ["menomonie", "dunn-county", "colfax", "boyceville", "downing", "eau-galle", "elk-mound", "knapp", "ridgeland", "wheeler", "downsville", "rock-falls", "sand-creek"]
+ },
+ "eau-claire": {
+  "name": "Eau Claire",
+  "slug": "eau-claire",
+  "fips": "55035",
+  "seat": "Eau Claire",
+  "zip": "54701",
+  "lat": 44.7268,
+  "lon": -91.2864,
+  "radiusKm": 38,
+  "terminal": {
+   "id": "961",
+   "city": "Chippewa Falls, WI",
+   "product": "ULC10"
+  },
+  "towns": ["eau-claire", "eau-claire-county", "altoona", "augusta", "eleva", "fairchild", "fall-creek"]
+ },
+ "florence": {
+  "name": "Florence",
+  "slug": "florence",
+  "fips": "55037",
+  "seat": "Florence",
+  "zip": "54121",
+  "lat": 45.8671,
+  "lon": -88.3707,
+  "radiusKm": 35,
+  "terminal": {
+   "id": "963",
+   "city": "Green Bay, WI",
+   "product": "ULC10"
+  },
+  "towns": ["florence", "florence-county", "fence", "long-lake"]
+ },
+ "fond-du-lac": {
+  "name": "Fond du Lac",
+  "slug": "fond-du-lac",
+  "fips": "55039",
+  "seat": "Fond du Lac",
+  "zip": "54935",
+  "lat": 43.7406,
+  "lon": -88.5235,
+  "radiusKm": 42,
+  "terminal": {
+   "id": "973",
+   "city": "Waupun, WI",
+   "product": "ULC10"
+  },
+  "towns": ["fond-du-lac", "fond-du-lac-county", "ripon", "eden", "waupun", "rosendale", "malone", "brandon", "campbellsport", "eldorado", "mount-calvary", "oakfield", "saint-cloud", "van-dyne", "fairwater"]
+ },
+ "forest": {
+  "name": "Forest",
+  "slug": "forest",
+  "fips": "55041",
+  "seat": "Crandon",
+  "zip": "54520",
+  "lat": 45.7253,
+  "lon": -88.7364,
+  "radiusKm": 51,
+  "terminal": {
+   "id": "963",
+   "city": "Green Bay, WI",
+   "product": "ULC10"
+  },
+  "towns": ["crandon", "forest-county", "wabeno", "laona", "argonne", "armstrong-creek"]
+ },
+ "grant": {
+  "name": "Grant",
+  "slug": "grant",
+  "fips": "55043",
+  "seat": "Lancaster",
+  "zip": "53813",
+  "lat": 42.8593,
+  "lon": -90.7947,
+  "radiusKm": 55,
+  "terminal": {
+   "id": "291",
+   "city": "Dubuque, IA",
+   "product": "ULC10"
+  },
+  "towns": ["lancaster", "grant-county", "boscobel", "platteville", "fennimore", "cuba-city", "bagley", "bloomington", "cassville", "glen-haven", "hazel-green", "livingston", "montfort", "mount-hope", "muscoda", "potosi", "stitzer", "woodman", "beetown", "dickeyville", "kieler", "patch-grove", "sinsinawa"]
+ },
+ "green": {
+  "name": "Green",
+  "slug": "green",
+  "fips": "55045",
+  "seat": "Monroe",
+  "zip": "53566",
+  "lat": 42.6788,
+  "lon": -89.6022,
+  "radiusKm": 33,
+  "terminal": {
+   "id": "967",
+   "city": "Madison, WI",
+   "product": "ULC10"
+  },
+  "towns": ["monroe", "green-county", "brodhead", "new-glarus", "albany", "browntown", "juda", "monticello"]
+ },
+ "green-lake": {
+  "name": "Green Lake",
+  "slug": "green-lake",
+  "fips": "55047",
+  "seat": "Green Lake",
+  "zip": "54941",
+  "lat": 43.8081,
+  "lon": -89.0656,
+  "radiusKm": 30,
+  "terminal": {
+   "id": "973",
+   "city": "Waupun, WI",
+   "product": "ULC10"
+  },
+  "towns": ["green-lake", "green-lake-county", "berlin", "markesan", "princeton", "dalton", "kingston", "marquette"]
+ },
+ "iowa": {
+  "name": "Iowa",
+  "slug": "iowa",
+  "fips": "55049",
+  "seat": "Dodgeville",
+  "zip": "53533",
+  "lat": 43.0099,
+  "lon": -90.134,
+  "radiusKm": 38,
+  "terminal": {
+   "id": "967",
+   "city": "Madison, WI",
+   "product": "ULC10"
+  },
+  "towns": ["dodgeville", "iowa-county", "mineral-point", "barneveld", "livingston", "arena", "avoca", "cobb", "highland", "hollandale", "linden", "rewey", "ridgeway", "edmund"]
+ },
+ "iron": {
+  "name": "Iron",
+  "slug": "iron",
+  "fips": "55051",
+  "seat": "Hurley",
+  "zip": "54534",
+  "lat": 46.2855,
+  "lon": -90.2405,
+  "radiusKm": 47,
+  "terminal": {
+   "id": "971",
+   "city": "Superior, WI",
+   "product": "ULC10"
+  },
+  "towns": ["hurley", "iron-county", "mercer", "gile", "montreal", "saxon", "upson", "iron-belt"]
+ },
+ "jackson": {
+  "name": "Jackson",
+  "slug": "jackson",
+  "fips": "55053",
+  "seat": "Black River Falls",
+  "zip": "54615",
+  "lat": 44.3339,
+  "lon": -90.7389,
+  "radiusKm": 50,
+  "terminal": {
+   "id": "965",
+   "city": "Junction City, WI",
+   "product": "ULC10"
+  },
+  "towns": ["black-river-falls", "jackson-county", "hixton", "alma-center", "merrillan", "melrose", "taylor", "mather", "millston"]
+ },
+ "jefferson": {
+  "name": "Jefferson",
+  "slug": "jefferson",
+  "fips": "55055",
+  "seat": "Jefferson",
+  "zip": "53549",
+  "lat": 43.0202,
+  "lon": -88.7747,
+  "radiusKm": 33,
+  "terminal": {
+   "id": "967",
+   "city": "Madison, WI",
+   "product": "ULC10"
+  },
+  "towns": ["jefferson", "jefferson-county", "fort-atkinson", "watertown", "lake-mills", "johnson-creek", "palmyra", "oconomowoc", "sullivan", "waterloo", "helenville", "ixonia"]
+ },
+ "juneau": {
+  "name": "Juneau",
+  "slug": "juneau",
+  "fips": "55057",
+  "seat": "Mauston",
+  "zip": "53948",
+  "lat": 43.9452,
+  "lon": -90.0492,
+  "radiusKm": 45,
+  "terminal": {
+   "id": "965",
+   "city": "Junction City, WI",
+   "product": "ULC10"
+  },
+  "towns": ["mauston", "juneau-county", "new-lisbon", "necedah", "elroy", "wonewoc", "camp-douglas", "lyndon-station", "hustler", "union-center"]
+ },
+ "kenosha": {
+  "name": "Kenosha",
+  "slug": "kenosha",
+  "fips": "55059",
+  "seat": "Kenosha",
+  "zip": "53140",
+  "lat": 42.5808,
+  "lon": -88.0532,
+  "radiusKm": 28,
+  "terminal": {
+   "id": "969",
+   "city": "Milwaukee, WI",
+   "product": "87RE10"
+  },
+  "towns": ["kenosha", "kenosha-county", "pleasant-prairie", "trevor", "salem", "twin-lakes", "bristol", "silver-lake", "wilmot", "bassett", "benet-lake", "camp-lake", "new-munster", "powers-lake", "somers", "woodworth"]
+ },
+ "kewaunee": {
+  "name": "Kewaunee",
+  "slug": "kewaunee",
+  "fips": "55061",
+  "seat": "Kewaunee",
+  "zip": "54216",
+  "lat": 44.5021,
+  "lon": -87.5697,
+  "radiusKm": 30,
+  "terminal": {
+   "id": "963",
+   "city": "Green Bay, WI",
+   "product": "ULC10"
+  },
+  "towns": ["kewaunee", "kewaunee-county", "luxemburg", "algoma", "denmark", "casco"]
+ },
+ "la-crosse": {
+  "name": "La Crosse",
+  "slug": "la-crosse",
+  "fips": "55063",
+  "seat": "La Crosse",
+  "zip": "54601",
+  "lat": 43.9025,
+  "lon": -91.1653,
+  "radiusKm": 34,
+  "terminal": {
+   "id": "513",
+   "city": "Rochester, MN",
+   "product": "ULC10"
+  },
+  "towns": ["la-crosse", "la-crosse-county", "onalaska", "west-salem", "holmen", "bangor", "rockland", "mindoro"]
+ },
+ "lafayette": {
+  "name": "Lafayette",
+  "slug": "lafayette",
+  "fips": "55065",
+  "seat": "Darlington",
+  "zip": "53530",
+  "lat": 42.6597,
+  "lon": -90.1322,
+  "radiusKm": 35,
+  "terminal": {
+   "id": "291",
+   "city": "Dubuque, IA",
+   "product": "ULC10"
+  },
+  "towns": ["darlington", "lafayette-county", "belmont", "benton", "argyle", "gratiot", "blanchardville", "shullsburg", "south-wayne", "woodford"]
+ },
+ "langlade": {
+  "name": "Langlade",
+  "slug": "langlade",
+  "fips": "55067",
+  "seat": "Antigo",
+  "zip": "54409",
+  "lat": 45.2494,
+  "lon": -89.0336,
+  "radiusKm": 44,
+  "terminal": {
+   "id": "965",
+   "city": "Junction City, WI",
+   "product": "ULC10"
+  },
+  "towns": ["antigo", "langlade-county", "elcho", "bryant", "deerbrook", "elton", "pearson", "pickerel", "summit-lake", "white-lake", "phlox"]
+ },
+ "lincoln": {
+  "name": "Lincoln",
+  "slug": "lincoln",
+  "fips": "55069",
+  "seat": "Merrill",
+  "zip": "54452",
+  "lat": 45.3372,
+  "lon": -89.7355,
+  "radiusKm": 40,
+  "terminal": {
+   "id": "965",
+   "city": "Junction City, WI",
+   "product": "ULC10"
+  },
+  "towns": ["merrill", "lincoln-county", "tomahawk", "gleason", "irma", "heafford-junction"]
+ },
+ "manitowoc": {
+  "name": "Manitowoc",
+  "slug": "manitowoc",
+  "fips": "55071",
+  "seat": "Manitowoc",
+  "zip": "54220",
+  "lat": 44.1096,
+  "lon": -87.7753,
+  "radiusKm": 38,
+  "terminal": {
+   "id": "963",
+   "city": "Green Bay, WI",
+   "product": "ULC10"
+  },
+  "towns": ["manitowoc", "manitowoc-county", "two-rivers", "kiel", "cleveland", "whitelaw", "reedsville", "kellnersville", "saint-nazianz", "maribel", "mishicot", "newton", "valders", "collins", "francis-creek", "tisch-mills"]
+ },
+ "marathon": {
+  "name": "Marathon",
+  "slug": "marathon",
+  "fips": "55073",
+  "seat": "Wausau",
+  "zip": "54401",
+  "lat": 44.901,
+  "lon": -89.77,
+  "radiusKm": 55,
+  "terminal": {
+   "id": "965",
+   "city": "Junction City, WI",
+   "product": "ULC10"
+  },
+  "towns": ["wausau", "marathon-county", "weston", "mosinee", "rothschild", "marathon", "edgar", "kronenwetter", "marathon-city", "abbotsford", "aniwa", "athens", "eland", "hatley", "ringle", "schofield", "spencer", "stratford", "brokaw", "elderon", "galloway"]
+ },
+ "marinette": {
+  "name": "Marinette",
+  "slug": "marinette",
+  "fips": "55075",
+  "seat": "Marinette",
+  "zip": "54143",
+  "lat": 45.3806,
+  "lon": -87.9591,
+  "radiusKm": 58,
+  "terminal": {
+   "id": "963",
+   "city": "Green Bay, WI",
+   "product": "ULC10"
+  },
+  "towns": ["marinette", "marinette-county", "crivitz", "niagara", "wausaukee", "coleman", "peshtigo", "amberg", "athelstane", "dunbar", "goodman", "pembine", "porterfield", "pound"]
+ },
+ "marquette": {
+  "name": "Marquette",
+  "slug": "marquette",
+  "fips": "55077",
+  "seat": "Montello",
+  "zip": "53949",
+  "lat": 43.8127,
+  "lon": -89.3843,
+  "radiusKm": 31,
+  "terminal": {
+   "id": "973",
+   "city": "Waupun, WI",
+   "product": "ULC10"
+  },
+  "towns": ["montello", "marquette-county", "westfield", "oxford", "briggsville", "neshkoro", "endeavor", "packwaukee"]
+ },
+ "menominee": {
+  "name": "Menominee",
+  "slug": "menominee",
+  "fips": "55078",
+  "seat": "Keshena",
+  "zip": "54135",
+  "lat": 44.9866,
+  "lon": -88.733,
+  "radiusKm": 30,
+  "terminal": {
+   "id": "963",
+   "city": "Green Bay, WI",
+   "product": "ULC10"
+  },
+  "towns": ["keshena", "menominee-county", "neopit"]
+ },
+ "milwaukee": {
+  "name": "Milwaukee",
+  "slug": "milwaukee",
+  "fips": "55079",
+  "seat": "Milwaukee",
+  "zip": "53202",
+  "lat": 43.0174,
+  "lon": -87.9485,
+  "radiusKm": 27,
+  "terminal": {
+   "id": "969",
+   "city": "Milwaukee, WI",
+   "product": "87RE10"
+  },
+  "towns": ["milwaukee", "milwaukee-county", "west-allis", "wauwatosa", "oak-creek", "franklin", "greenfield", "hales-corners", "cudahy", "shorewood", "glendale", "south-milwaukee", "whitefish-bay", "greendale", "bayside", "brown-deer", "saint-francis"]
+ },
+ "monroe": {
+  "name": "Monroe",
+  "slug": "monroe",
+  "fips": "55081",
+  "seat": "Sparta",
+  "zip": "54656",
+  "lat": 43.9418,
+  "lon": -90.6425,
+  "radiusKm": 41,
+  "terminal": {
+   "id": "965",
+   "city": "Junction City, WI",
+   "product": "ULC10"
+  },
+  "towns": ["sparta", "monroe-county", "tomah", "cashton", "warrens", "kendall", "norwalk", "wilton", "cataract", "oakdale", "tunnel-city"]
+ },
+ "oconto": {
+  "name": "Oconto",
+  "slug": "oconto",
+  "fips": "55083",
+  "seat": "Oconto",
+  "zip": "54153",
+  "lat": 45.0281,
+  "lon": -88.2213,
+  "radiusKm": 58,
+  "terminal": {
+   "id": "963",
+   "city": "Green Bay, WI",
+   "product": "ULC10"
+  },
+  "towns": ["oconto", "oconto-county", "oconto-falls", "lena", "abrams", "gillett", "lakewood", "little-suamico", "mountain", "sobieski", "suring", "townsend"]
+ },
+ "oneida": {
+  "name": "Oneida",
+  "slug": "oneida",
+  "fips": "55085",
+  "seat": "Rhinelander",
+  "zip": "54501",
+  "lat": 45.6831,
+  "lon": -89.5453,
+  "radiusKm": 51,
+  "terminal": {
+   "id": "965",
+   "city": "Junction City, WI",
+   "product": "ULC10"
+  },
+  "towns": ["rhinelander", "oneida-county", "minocqua", "woodruff", "lake-tomahawk", "harshaw", "hazelhurst", "pelican-lake", "three-lakes", "tripoli", "mc-naughton"]
+ },
+ "outagamie": {
+  "name": "Outagamie",
+  "slug": "outagamie",
+  "fips": "55087",
+  "seat": "Appleton",
+  "zip": "54911",
+  "lat": 44.4163,
+  "lon": -88.4652,
+  "radiusKm": 35,
+  "terminal": {
+   "id": "963",
+   "city": "Green Bay, WI",
+   "product": "ULC10"
+  },
+  "towns": ["appleton", "outagamie-county", "kaukauna", "grand-chute", "kimberly", "little-chute", "new-london", "seymour", "black-creek", "shiocton", "combined-locks", "hortonville", "greenville", "oneida", "little-chute-wi", "bear-creek", "dale", "freedom", "nichols"]
+ },
+ "ozaukee": {
+  "name": "Ozaukee",
+  "slug": "ozaukee",
+  "fips": "55089",
+  "seat": "Port Washington",
+  "zip": "53074",
+  "lat": 43.3675,
+  "lon": -87.9283,
+  "radiusKm": 28,
+  "terminal": {
+   "id": "969",
+   "city": "Milwaukee, WI",
+   "product": "87RE10"
+  },
+  "towns": ["port-washington", "ozaukee-county", "cedarburg", "mequon", "belgium", "fredonia", "saukville", "grafton"]
+ },
+ "pepin": {
+  "name": "Pepin",
+  "slug": "pepin",
+  "fips": "55091",
+  "seat": "Durand",
+  "zip": "54736",
+  "lat": 44.5453,
+  "lon": -91.9833,
+  "radiusKm": 36,
+  "terminal": {
+   "id": "961",
+   "city": "Chippewa Falls, WI",
+   "product": "ULC10"
+  },
+  "towns": ["durand", "pepin-county", "arkansaw", "stockholm", "pepin"]
+ },
+ "pierce": {
+  "name": "Pierce",
+  "slug": "pierce",
+  "fips": "55093",
+  "seat": "Ellsworth",
+  "zip": "54011",
+  "lat": 44.7008,
+  "lon": -92.4688,
+  "radiusKm": 37,
+  "terminal": {
+   "id": "511",
+   "city": "Minneapolis / St. Paul, MN",
+   "product": "ULC10"
+  },
+  "towns": ["ellsworth", "pierce-county", "river-falls", "spring-valley", "hager-city", "maiden-rock", "elmwood", "bay-city", "beldenville", "plum-city", "prescott", "east-ellsworth"]
+ },
+ "polk": {
+  "name": "Polk",
+  "slug": "polk",
+  "fips": "55095",
+  "seat": "Balsam Lake",
+  "zip": "54810",
+  "lat": 45.4691,
+  "lon": -92.5213,
+  "radiusKm": 46,
+  "terminal": {
+   "id": "511",
+   "city": "Minneapolis / St. Paul, MN",
+   "product": "ULC10"
+  },
+  "towns": ["balsam-lake", "polk-county", "amery", "st-croix-falls", "turtle-lake", "clear-lake", "luck", "milltown", "centuria", "clayton", "cushing", "dresser", "frederic", "osceola", "saint-croix-falls", "star-prairie"]
+ },
+ "portage": {
+  "name": "Portage",
+  "slug": "portage",
+  "fips": "55097",
+  "seat": "Stevens Point",
+  "zip": "54481",
+  "lat": 44.4642,
+  "lon": -89.5343,
+  "radiusKm": 40,
+  "terminal": {
+   "id": "965",
+   "city": "Junction City, WI",
+   "product": "ULC10"
+  },
+  "towns": ["stevens-point", "portage-county", "plover", "rosholt", "amherst", "almond", "amherst-junction", "bancroft", "custer", "junction-city", "nelsonville"]
+ },
+ "price": {
+  "name": "Price",
+  "slug": "price",
+  "fips": "55099",
+  "seat": "Phillips",
+  "zip": "54555",
+  "lat": 45.6799,
+  "lon": -90.3605,
+  "radiusKm": 47,
+  "terminal": {
+   "id": "961",
+   "city": "Chippewa Falls, WI",
+   "product": "ULC10"
+  },
+  "towns": ["phillips", "price-county", "prentice", "catawba", "park-falls", "brantwood", "fifield", "kennan", "ogema"]
+ },
+ "racine": {
+  "name": "Racine",
+  "slug": "racine",
+  "fips": "55101",
+  "seat": "Racine",
+  "zip": "53402",
+  "lat": 42.7271,
+  "lon": -88.0365,
+  "radiusKm": 31,
+  "terminal": {
+   "id": "969",
+   "city": "Milwaukee, WI",
+   "product": "87RE10"
+  },
+  "towns": ["racine", "racine-county", "burlington", "sturtevant", "waterford", "union-grove", "mount-pleasant", "franksville", "wind-lake", "caledonia", "kansasville", "mt-pleasant", "rochester"]
+ },
+ "richland": {
+  "name": "Richland",
+  "slug": "richland",
+  "fips": "55103",
+  "seat": "Richland Center",
+  "zip": "53581",
+  "lat": 43.3597,
+  "lon": -90.4318,
+  "radiusKm": 35,
+  "terminal": {
+   "id": "967",
+   "city": "Madison, WI",
+   "product": "ULC10"
+  },
+  "towns": ["richland-center", "richland-county", "blue-river", "cazenovia", "lone-rock", "viola", "gotham", "sextonville"]
+ },
+ "rock": {
+  "name": "Rock",
+  "slug": "rock",
+  "fips": "55105",
+  "seat": "Janesville",
+  "zip": "53545",
+  "lat": 42.6707,
+  "lon": -89.0728,
+  "radiusKm": 37,
+  "terminal": {
+   "id": "355",
+   "city": "Rockford, IL",
+   "product": "ULC10"
+  },
+  "towns": ["janesville", "rock-county", "beloit", "edgerton", "milton", "evansville", "orfordville", "clinton", "avalon", "afton", "footville", "hanover"]
+ },
+ "rusk": {
+  "name": "Rusk",
+  "slug": "rusk",
+  "fips": "55107",
+  "seat": "Ladysmith",
+  "zip": "54848",
+  "lat": 45.4651,
+  "lon": -91.11,
+  "radiusKm": 44,
+  "terminal": {
+   "id": "961",
+   "city": "Chippewa Falls, WI",
+   "product": "ULC10"
+  },
+  "towns": ["ladysmith", "rusk-county", "bruce", "tony", "weyerhauser", "conrath", "glen-flora", "hawkins", "sheldon", "weyerhaeuser"]
+ },
+ "sauk": {
+  "name": "Sauk",
+  "slug": "sauk",
+  "fips": "55111",
+  "seat": "Baraboo",
+  "zip": "53913",
+  "lat": 43.4028,
+  "lon": -89.9559,
+  "radiusKm": 45,
+  "terminal": {
+   "id": "967",
+   "city": "Madison, WI",
+   "product": "ULC10"
+  },
+  "towns": ["baraboo", "sauk-county", "reedsburg", "prairie-du-sac", "plain", "wisconsin-dells", "loganville", "north-freedom", "spring-green", "sauk-city", "hillpoint", "la-valle", "merrimac", "rock-springs", "lake-delton", "lime-ridge"]
+ },
+ "sawyer": {
+  "name": "Sawyer",
+  "slug": "sawyer",
+  "fips": "55113",
+  "seat": "Hayward",
+  "zip": "54843",
+  "lat": 45.8973,
+  "lon": -91.1141,
+  "radiusKm": 50,
+  "terminal": {
+   "id": "961",
+   "city": "Chippewa Falls, WI",
+   "product": "ULC10"
+  },
+  "towns": ["hayward", "sawyer-county", "couderay", "exeland", "ojibwa", "radisson", "stone-lake", "winter", "edgewater"]
+ },
+ "shawano": {
+  "name": "Shawano",
+  "slug": "shawano",
+  "fips": "55115",
+  "seat": "Shawano",
+  "zip": "54166",
+  "lat": 44.8071,
+  "lon": -88.7333,
+  "radiusKm": 51,
+  "terminal": {
+   "id": "963",
+   "city": "Green Bay, WI",
+   "product": "ULC10"
+  },
+  "towns": ["shawano", "shawano-county", "bonduel", "bowler", "wittenberg", "tigerton", "birnamwood", "caroline", "cecil", "green-valley", "gresham", "krakow", "leopolis", "tilleda", "mattoon", "zachow"]
+ },
+ "sheboygan": {
+  "name": "Sheboygan",
+  "slug": "sheboygan",
+  "fips": "55117",
+  "seat": "Sheboygan",
+  "zip": "53081",
+  "lat": 43.7173,
+  "lon": -87.9312,
+  "radiusKm": 32,
+  "terminal": {
+   "id": "973",
+   "city": "Waupun, WI",
+   "product": "ULC10"
+  },
+  "towns": ["sheboygan", "sheboygan-county", "sheboygan-falls", "plymouth", "oostburg", "waldo", "cedar-grove", "glenbeulah", "kohler", "howards-grove", "elkhart-lake", "cascade", "random-lake", "adell", "greenbush", "hingham"]
+ },
+ "st-croix": {
+  "name": "St. Croix",
+  "slug": "st-croix",
+  "fips": "55109",
+  "seat": "Hudson",
+  "zip": "54016",
+  "lat": 45.034,
+  "lon": -92.4645,
+  "radiusKm": 38,
+  "terminal": {
+   "id": "511",
+   "city": "Minneapolis / St. Paul, MN",
+   "product": "ULC10"
+  },
+  "towns": ["hudson", "st-croix-county", "baldwin", "new-richmond", "river-falls", "roberts", "woodville", "hammond", "wilson", "glenwood-city", "north-hudson", "somerset", "deer-park", "houlton"]
+ },
+ "taylor": {
+  "name": "Taylor",
+  "slug": "taylor",
+  "fips": "55119",
+  "seat": "Medford",
+  "zip": "54451",
+  "lat": 45.2065,
+  "lon": -90.4837,
+  "radiusKm": 45,
+  "terminal": {
+   "id": "961",
+   "city": "Chippewa Falls, WI",
+   "product": "ULC10"
+  },
+  "towns": ["medford", "taylor-county", "stetsonville", "gilman", "lublin", "rib-lake", "westboro", "hannibal", "jump-river"]
+ },
+ "trempealeau": {
+  "name": "Trempealeau",
+  "slug": "trempealeau",
+  "fips": "55121",
+  "seat": "Whitehall",
+  "zip": "54773",
+  "lat": 44.2906,
+  "lon": -91.3824,
+  "radiusKm": 44,
+  "terminal": {
+   "id": "961",
+   "city": "Chippewa Falls, WI",
+   "product": "ULC10"
+  },
+  "towns": ["whitehall", "trempealeau-county", "arcadia", "galesville", "blair", "independence", "osseo", "dodge", "ettrick", "strum", "trempealeau", "pigeon-falls"]
+ },
+ "vernon": {
+  "name": "Vernon",
+  "slug": "vernon",
+  "fips": "55123",
+  "seat": "Viroqua",
+  "zip": "54665",
+  "lat": 43.5771,
+  "lon": -90.7921,
+  "radiusKm": 48,
+  "terminal": {
+   "id": "291",
+   "city": "Dubuque, IA",
+   "product": "ULC10"
+  },
+  "towns": ["viroqua", "vernon-county", "hillsboro", "coon-valley", "stoddard", "westby", "chaseburg", "de-soto", "genoa", "la-farge", "ontario", "readstown"]
+ },
+ "vilas": {
+  "name": "Vilas",
+  "slug": "vilas",
+  "fips": "55125",
+  "seat": "Eagle River",
+  "zip": "54521",
+  "lat": 46.0783,
+  "lon": -89.4883,
+  "radiusKm": 53,
+  "terminal": {
+   "id": "965",
+   "city": "Junction City, WI",
+   "product": "ULC10"
+  },
+  "towns": ["eagle-river", "vilas-county", "arbor-vitae", "st-germain", "land-o-lakes", "boulder-junction", "sayner", "conover", "lac-du-flambeau", "manitowish-waters", "phelps", "presque-isle", "saint-germain", "star-lake", "woodruff"]
+ },
+ "walworth": {
+  "name": "Walworth",
+  "slug": "walworth",
+  "fips": "55127",
+  "seat": "Elkhorn",
+  "zip": "53121",
+  "lat": 42.6683,
+  "lon": -88.5409,
+  "radiusKm": 33,
+  "terminal": {
+   "id": "355",
+   "city": "Rockford, IL",
+   "product": "ULC10"
+  },
+  "towns": ["elkhorn", "walworth-county", "whitewater", "delavan", "lake-geneva", "east-troy", "walworth", "darien", "williams-bay", "sharon", "fontana", "genoa-city", "honey-creek", "lyons", "pell-lake", "springfield", "zenda"]
+ },
+ "washburn": {
+  "name": "Washburn",
+  "slug": "washburn",
+  "fips": "55129",
+  "seat": "Shell Lake",
+  "zip": "54871",
+  "lat": 45.8976,
+  "lon": -91.795,
+  "radiusKm": 41,
+  "terminal": {
+   "id": "971",
+   "city": "Superior, WI",
+   "product": "ULC10"
+  },
+  "towns": ["shell-lake", "washburn-county", "spooner", "minong", "birchwood", "sarona", "springbrook", "trego"]
+ },
+ "washington": {
+  "name": "Washington",
+  "slug": "washington",
+  "fips": "55131",
+  "seat": "West Bend",
+  "zip": "53090",
+  "lat": 43.3678,
+  "lon": -88.2293,
+  "radiusKm": 30,
+  "terminal": {
+   "id": "969",
+   "city": "Milwaukee, WI",
+   "product": "87RE10"
+  },
+  "towns": ["west-bend", "washington-county", "germantown", "hartford", "richfield", "jackson", "kewaskum", "slinger", "colgate", "allenton", "hubertus", "newburg"]
+ },
+ "waukesha": {
+  "name": "Waukesha",
+  "slug": "waukesha",
+  "fips": "55133",
+  "seat": "Waukesha",
+  "zip": "53186",
+  "lat": 43.0187,
+  "lon": -88.3027,
+  "radiusKm": 33,
+  "terminal": {
+   "id": "969",
+   "city": "Milwaukee, WI",
+   "product": "87RE10"
+  },
+  "towns": ["waukesha", "waukesha-county", "new-berlin", "oconomowoc", "menomonee-falls", "brookfield", "pewaukee", "muskego", "sussex", "hartland", "wales", "mukwonago", "lisbon", "elm-grove", "eagle", "big-bend", "butler", "colgate", "delafield", "north-prairie", "dousman", "germantown", "lannon", "nashotah", "okauchee", "genesee-depot", "madison", "merton", "north-lake"]
+ },
+ "waupaca": {
+  "name": "Waupaca",
+  "slug": "waupaca",
+  "fips": "55135",
+  "seat": "Waupaca",
+  "zip": "54981",
+  "lat": 44.462,
+  "lon": -88.915,
+  "radiusKm": 40,
+  "terminal": {
+   "id": "965",
+   "city": "Junction City, WI",
+   "product": "ULC10"
+  },
+  "towns": ["waupaca", "waupaca-county", "clintonville", "new-london", "iola", "weyauwega", "bear-creek", "fremont", "manawa", "marion", "ogdensburg", "scandinavia", "big-falls", "embarrass", "king", "readfield"]
+ },
+ "waushara": {
+  "name": "Waushara",
+  "slug": "waushara",
+  "fips": "55137",
+  "seat": "Wautoma",
+  "zip": "54982",
+  "lat": 44.1139,
+  "lon": -89.2421,
+  "radiusKm": 37,
+  "terminal": {
+   "id": "973",
+   "city": "Waupun, WI",
+   "product": "ULC10"
+  },
+  "towns": ["wautoma", "waushara-county", "redgranite", "coloma", "wild-rose", "hancock", "pine-river", "plainfield", "poy-sippi", "saxeville"]
+ },
+ "winnebago": {
+  "name": "Winnebago",
+  "slug": "winnebago",
+  "fips": "55139",
+  "seat": "Oshkosh",
+  "zip": "54901",
+  "lat": 44.0685,
+  "lon": -88.6449,
+  "radiusKm": 33,
+  "terminal": {
+   "id": "973",
+   "city": "Waupun, WI",
+   "product": "ULC10"
+  },
+  "towns": ["oshkosh", "winnebago-county", "neenah", "menasha", "omro", "appleton", "winneconne", "pickett", "larsen", "butte-des-morts", "eureka", "waukau", "winnebago"]
+ },
+ "wood": {
+  "name": "Wood",
+  "slug": "wood",
+  "fips": "55141",
+  "seat": "Wisconsin Rapids",
+  "zip": "54494",
+  "lat": 44.4664,
+  "lon": -90.0205,
+  "radiusKm": 39,
+  "terminal": {
+   "id": "965",
+   "city": "Junction City, WI",
+   "product": "ULC10"
+  },
+  "towns": ["wisconsin-rapids", "wood-county", "marshfield", "nekoosa", "rudolph", "auburndale", "arpin", "hewitt", "milladore", "pittsville", "port-edwards", "vesper", "babcock", "blenker"]
+ }
+}

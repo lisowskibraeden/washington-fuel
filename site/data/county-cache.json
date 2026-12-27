@@ -1560,5 +1560,55 @@
     },
     "checkedAt": "2026-12-26T23:06:02.833Z",
     "checkedWithPostalCode": "53225"
+  },
+  "17235 W BLUEMOUND RD, BROOKFIELD, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "17235 W BLUEMOUND RD, BROOKFIELD, WI, 53045",
+    "coordinates": {
+      "x": -88.127417165581,
+      "y": 43.036213504768
+    },
+    "checkedAt": "2026-12-27T16:16:55.902Z",
+    "checkedWithPostalCode": "53045"
+  },
+  "7616 W GOOD HOPE RD, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "7616 W GOOD HOPE RD, MILWAUKEE, WI, 53223",
+    "coordinates": {
+      "x": -88.005680290774,
+      "y": 43.148781955904
+    },
+    "checkedAt": "2026-12-27T16:16:56.473Z",
+    "checkedWithPostalCode": "53223"
+  },
+  "1445 WHITEROCK AVE, WAUKESHA, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "1445 WHITEROCK AVE, WAUKESHA, WI, 53186",
+    "coordinates": {
+      "x": -88.21811959422,
+      "y": 43.021993784519
+    },
+    "checkedAt": "2026-12-27T16:16:57.064Z",
+    "checkedWithPostalCode": null
+  },
+  "7605 W GOOD HOPE RD, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "7605 W GOOD HOPE RD, MILWAUKEE, WI, 53223",
+    "coordinates": {
+      "x": -88.005579743143,
+      "y": 43.148667517625
+    },
+    "checkedAt": "2026-12-27T16:16:57.247Z",
+    "checkedWithPostalCode": null
+  },
+  "7537 N TEUTONIA AVE, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "7537 N TEUTONIA AVE, MILWAUKEE, WI, 53209",
+    "coordinates": {
+      "x": -87.95872429144,
+      "y": 43.154662201521
+    },
+    "checkedAt": "2026-12-27T16:16:57.808Z",
+    "checkedWithPostalCode": "53209"
   }
 }

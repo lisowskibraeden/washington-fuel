@@ -1610,5 +1610,270 @@
     },
     "checkedAt": "2026-12-27T16:16:57.808Z",
     "checkedWithPostalCode": "53209"
+  },
+  "8210 W CAPITOL DR, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "8210 W CAPITOL DR, MILWAUKEE, WI, 53222",
+    "coordinates": {
+      "x": -88.015329054143,
+      "y": 43.089965082391
+    },
+    "checkedAt": "2026-12-28T21:31:25.521Z",
+    "checkedWithPostalCode": "53222"
+  },
+  "7110 W LISBON AVE, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "7110 W LISBON AVE, MILWAUKEE, WI, 53210",
+    "coordinates": {
+      "x": -88.00054603366,
+      "y": 43.075026949267
+    },
+    "checkedAt": "2026-12-28T21:31:25.522Z",
+    "checkedWithPostalCode": "53210"
+  },
+  "9040 W SILVER SPRING DR, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "9040 W SILVER SPRING DR, MILWAUKEE, WI, 53225",
+    "coordinates": {
+      "x": -88.025100763241,
+      "y": 43.119575866013
+    },
+    "checkedAt": "2026-12-28T21:31:26.062Z",
+    "checkedWithPostalCode": "53225"
+  },
+  "8632 N 107TH ST, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "8632 N 107TH ST, MILWAUKEE, WI, 53224",
+    "coordinates": {
+      "x": -88.044164352909,
+      "y": 43.174788030772
+    },
+    "checkedAt": "2026-12-28T21:31:26.080Z",
+    "checkedWithPostalCode": null
+  },
+  "11131 W HAMPTON AVE, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "11131 W HAMPTON AVE, MILWAUKEE, WI, 53225",
+    "coordinates": {
+      "x": -88.051806006758,
+      "y": 43.10475355941
+    },
+    "checkedAt": "2026-12-28T21:31:26.616Z",
+    "checkedWithPostalCode": "53225"
+  },
+  "N48W14738 LISBON RD, MENOMONEE FALLS, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "N48W14738 LISBON RD, MENOMONEE FALLS, WI, 53051",
+    "coordinates": {
+      "x": -88.095073235755,
+      "y": 43.104739299365
+    },
+    "checkedAt": "2026-12-28T21:31:27.143Z",
+    "checkedWithPostalCode": "53051"
+  },
+  "301 E CAPITOL DR, HARTLAND, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "301 W CAPITOL DR, HARTLAND, WI, 53029",
+    "coordinates": {
+      "x": -88.351209741138,
+      "y": 43.102686723897
+    },
+    "checkedAt": "2026-12-28T21:31:27.686Z",
+    "checkedWithPostalCode": "53029"
+  },
+  "N55W29411 CR-K, HARTLAND, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "N55W29411 CO RD K, HARTLAND, WI, 53029",
+    "coordinates": {
+      "x": -88.330674292262,
+      "y": 43.119676071906
+    },
+    "checkedAt": "2026-12-28T21:31:27.721Z",
+    "checkedWithPostalCode": "53029"
+  },
+  "700 HARTBROOK DR, HARTLAND, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "700 HARTBROOK DR, HARTLAND, WI, 53029",
+    "coordinates": {
+      "x": -88.336167483263,
+      "y": 43.110140556334
+    },
+    "checkedAt": "2026-12-28T21:31:27.727Z",
+    "checkedWithPostalCode": "53029"
+  },
+  "10501 W BROWN DEER RD, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "10501 W BROWN DEER RD, MILWAUKEE, WI, 53224",
+    "coordinates": {
+      "x": -88.036812870757,
+      "y": 43.177486380624
+    },
+    "checkedAt": "2026-12-28T21:31:28.241Z",
+    "checkedWithPostalCode": null
+  },
+  "N89W16812 APPLETON AVE, MENOMONEE FALLS, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "N89W16812 APPLETON AVE, MENOMONEE FALLS, WI, 53051",
+    "coordinates": {
+      "x": -88.118608303403,
+      "y": 43.180262704375
+    },
+    "checkedAt": "2026-12-28T21:31:28.275Z",
+    "checkedWithPostalCode": null
+  },
+  "N85W16198 APPLETON AVE, MENOMONEE FALLS, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "N85W16198 APPLETON AVE, MENOMONEE FALLS, WI, 53051",
+    "coordinates": {
+      "x": -88.111007426652,
+      "y": 43.173569230222
+    },
+    "checkedAt": "2026-12-28T21:31:28.789Z",
+    "checkedWithPostalCode": null
+  },
+  "7222 N TEUTONIA AVE, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "7222 N TEUTONIA AVE, MILWAUKEE, WI, 53209",
+    "coordinates": {
+      "x": -87.956679715312,
+      "y": 43.148921673271
+    },
+    "checkedAt": "2026-12-28T21:31:29.353Z",
+    "checkedWithPostalCode": null
+  },
+  "N75W13916 APPLETON AVE, MENOMONEE FALLS, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "N75W13916 APPLETON AVE, MENOMONEE FALLS, WI, 53051",
+    "coordinates": {
+      "x": -88.083230260043,
+      "y": 43.155032317073
+    },
+    "checkedAt": "2026-12-28T21:31:29.878Z",
+    "checkedWithPostalCode": null
+  },
+  "5401 N LOVERS LN RD, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "5401 N LOVERS LANE RD, MILWAUKEE, WI, 53225",
+    "coordinates": {
+      "x": -88.055779811039,
+      "y": 43.115358738258
+    },
+    "checkedAt": "2026-12-28T21:31:30.456Z",
+    "checkedWithPostalCode": "53225"
+  },
+  "W240 N1485 PEWAUKEE RD, WAUKESHA, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "W240N1485 PEWAUKEE RD, WAUKESHA, WI, 53188",
+    "coordinates": {
+      "x": -88.225821535874,
+      "y": 43.05077576635
+    },
+    "checkedAt": "2026-12-28T21:31:31.032Z",
+    "checkedWithPostalCode": "53188"
+  },
+  "N88W15167 MAIN ST, MENOMONEE FALLS, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "N88W15167 MAIN ST, MENOMONEE FALLS, WI, 53051",
+    "coordinates": {
+      "x": -88.097925293751,
+      "y": 43.177782243694
+    },
+    "checkedAt": "2026-12-28T21:31:31.766Z",
+    "checkedWithPostalCode": null
+  },
+  "1149 FOND DU LAC AVE, KEWASKUM, WI": {
+    "countyFips": "55131",
+    "matchedAddress": "1149 FOND DU LAC AVE, KEWASKUM, WI, 53040",
+    "coordinates": {
+      "x": -88.227522564108,
+      "y": 43.518998479332
+    },
+    "checkedAt": "2026-12-28T21:31:32.349Z",
+    "checkedWithPostalCode": "53040"
+  },
+  "7605 W LISBON AVE, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "7605 W LISBON AVE, MILWAUKEE, WI, 53222",
+    "coordinates": {
+      "x": -88.007508093778,
+      "y": 43.077909034063
+    },
+    "checkedAt": "2026-12-28T21:31:32.863Z",
+    "checkedWithPostalCode": "53222"
+  },
+  "N71W13161 APPLETON AVE, MENOMONEE FALLS, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "N71W13161 APPLETON AVE, MENOMONEE FALLS, WI, 53051",
+    "coordinates": {
+      "x": -88.073830990494,
+      "y": 43.147926460959
+    },
+    "checkedAt": "2026-12-28T21:31:33.394Z",
+    "checkedWithPostalCode": "53051"
+  },
+  "W213N16770 GLEN BROOKE DR, JACKSON, WI": {
+    "countyFips": "55131",
+    "matchedAddress": "W213N16770 GLEN BROOKE DR, JACKSON, WI, 53037",
+    "coordinates": {
+      "x": -88.172540556736,
+      "y": 43.320825118502
+    },
+    "checkedAt": "2026-12-28T21:31:33.909Z",
+    "checkedWithPostalCode": null
+  },
+  "6011 W BRADLEY RD, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "6011 W BRADLEY RD, MILWAUKEE, WI, 53223",
+    "coordinates": {
+      "x": -87.98501993055,
+      "y": 43.163034604937
+    },
+    "checkedAt": "2026-12-28T21:31:34.453Z",
+    "checkedWithPostalCode": null
+  },
+  "6002 W VILLARD AVE, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "6002 W VILLARD AVE, MILWAUKEE, WI, 53218",
+    "coordinates": {
+      "x": -87.98629030152,
+      "y": 43.112094520457
+    },
+    "checkedAt": "2026-12-28T21:31:34.491Z",
+    "checkedWithPostalCode": "53218"
+  },
+  "6727 W VILLARD AVE, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "6727 W VILLARD AVE, MILWAUKEE, WI, 53218",
+    "coordinates": {
+      "x": -87.99520675966,
+      "y": 43.112089127164
+    },
+    "checkedAt": "2026-12-28T21:31:35.055Z",
+    "checkedWithPostalCode": "53218"
+  },
+  "9026 W BROWN DEER RD, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "9026 W BROWN DEER RD, MILWAUKEE, WI, 53224",
+    "coordinates": {
+      "x": -88.01809310634,
+      "y": 43.177932019597
+    },
+    "checkedAt": "2026-12-28T21:31:35.579Z",
+    "checkedWithPostalCode": "53224"
+  },
+  "2545 MAYFIELD WAY, RICHFIELD, WI": {
+    "countyFips": "55131",
+    "matchedAddress": "2545 MAYFIELD WAY, RICHFIELD, WI, 53076",
+    "coordinates": {
+      "x": -88.191504739992,
+      "y": 43.281478780339
+    },
+    "checkedAt": "2026-12-28T21:31:36.075Z",
+    "checkedWithPostalCode": "53076"
+  },
+  "112 N PORT WASHINGTON RD, GRAFTON, WI": {
+    "countyFips": null,
+    "checkedAt": "2026-12-28T21:31:36.487Z",
+    "checkedWithPostalCode": null
   }
 }

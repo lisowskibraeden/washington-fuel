@@ -1875,5 +1875,110 @@
     "countyFips": null,
     "checkedAt": "2026-12-28T21:31:36.487Z",
     "checkedWithPostalCode": null
+  },
+  "4230 W GOOD HOPE RD, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "4230 W GOOD HOPE RD, MILWAUKEE, WI, 53209",
+    "coordinates": {
+      "x": -87.964648408735,
+      "y": 43.148634595313
+    },
+    "checkedAt": "2026-12-29T18:44:28.453Z",
+    "checkedWithPostalCode": null
+  },
+  "9114 W SIVER SPRING DR, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "9114 W SILVER SPRING DR, MILWAUKEE, WI, 53225",
+    "coordinates": {
+      "x": -88.026134711802,
+      "y": 43.11957045567
+    },
+    "checkedAt": "2026-12-29T18:44:28.998Z",
+    "checkedWithPostalCode": "53225"
+  },
+  "5909 W GOOD HOPE RD, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "5909 W GOOD HOPE RD, MILWAUKEE, WI, 53223",
+    "coordinates": {
+      "x": -87.984479249214,
+      "y": 43.148487546732
+    },
+    "checkedAt": "2026-12-29T18:44:29.517Z",
+    "checkedWithPostalCode": "53223"
+  },
+  "6410 W SILVER SPRING DR, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "6410 W SILVER SPRING DR, MILWAUKEE, WI, 53218",
+    "coordinates": {
+      "x": -87.991284119213,
+      "y": 43.119466330225
+    },
+    "checkedAt": "2026-12-29T18:44:30.079Z",
+    "checkedWithPostalCode": "53218"
+  },
+  "6330 W SILVER SPRING DR, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "6330 W SILVER SPRING DR, MILWAUKEE, WI, 53218",
+    "coordinates": {
+      "x": -87.990122144816,
+      "y": 43.119447436618
+    },
+    "checkedAt": "2026-12-29T18:44:30.718Z",
+    "checkedWithPostalCode": "53218"
+  },
+  "6373 N 91ST ST, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "6373 N 91ST ST, MILWAUKEE, WI, 53225",
+    "coordinates": {
+      "x": -88.025535905203,
+      "y": 43.13352808101
+    },
+    "checkedAt": "2026-12-29T18:44:31.288Z",
+    "checkedWithPostalCode": "53225"
+  },
+  "1117 WASHINGTON ST, GRAFTON, WI": {
+    "countyFips": "55089",
+    "matchedAddress": "1117 WASHINGTON ST, GRAFTON, WI, 53024",
+    "coordinates": {
+      "x": -87.952703266785,
+      "y": 43.319883598899
+    },
+    "checkedAt": "2026-12-29T18:44:31.937Z",
+    "checkedWithPostalCode": null
+  },
+  "N56W17450 SILVER SPRING DR, MENOMONEE FALLS, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "N56W17450 SILVER SPRING DR, MENOMONEE FALLS, WI, 53051",
+    "coordinates": {
+      "x": -88.128107237988,
+      "y": 43.11931541264
+    },
+    "checkedAt": "2026-12-29T18:44:32.544Z",
+    "checkedWithPostalCode": "53051"
+  },
+  "W62N174 WASHINGTON AVE, CEDARBURG, WI": {
+    "countyFips": null,
+    "checkedAt": "2026-12-29T18:44:32.942Z",
+    "checkedWithPostalCode": "53012"
+  },
+  "622 GENESEE ST, DELAFIELD, WI": {
+    "countyFips": "55133",
+    "matchedAddress": "622 N GENESEE ST, DELAFIELD, WI, 53018",
+    "coordinates": {
+      "x": -88.404085853531,
+      "y": 43.06100881422
+    },
+    "checkedAt": "2026-12-29T18:44:33.677Z",
+    "checkedWithPostalCode": "53018"
+  },
+  "5990 W GOOD HOPE RD, MILWAUKEE, WI": {
+    "countyFips": "55079",
+    "matchedAddress": "5990 W GOOD HOPE RD, MILWAUKEE, WI, 53223",
+    "coordinates": {
+      "x": -87.98527156626,
+      "y": 43.148599767312
+    },
+    "checkedAt": "2026-12-29T18:44:34.235Z",
+    "checkedWithPostalCode": "53223"
   }
 }

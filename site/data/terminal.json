@@ -3,11 +3,11 @@
   "terminal": "969",
   "city": "Milwaukee, WI",
   "product": "87RE10",
-  "reportDate": "2026-12-30",
+  "reportDate": "2026-12-31",
   "reportTime": "10:30 AM",
-  "wholesale": 2.1995,
+  "wholesale": 2.1532,
   "source": "https://old.axxispetro.com/download/wisconsin-cta.txt",
-  "attemptedAt": "2026-12-30T22:26:05.103Z",
-  "retrievedAt": "2026-12-30T22:26:05.464Z",
+  "attemptedAt": "2026-12-31T18:44:31.136Z",
+  "retrievedAt": "2026-12-31T18:44:31.490Z",
   "lastError": null
 }

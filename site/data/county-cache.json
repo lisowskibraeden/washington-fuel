@@ -2095,5 +2095,10 @@
     },
     "checkedAt": "2027-01-01T16:53:43.309Z",
     "checkedWithPostalCode": null
+  },
+  "649 N HWY 67, ASHIPPUN, WI": {
+    "countyFips": null,
+    "checkedAt": "2027-01-02T17:24:16.432Z",
+    "checkedWithPostalCode": "53003"
   }
 }
